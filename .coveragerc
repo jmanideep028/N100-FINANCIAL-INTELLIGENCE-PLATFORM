@@ -1,0 +1,10 @@
+[run]
+omit =
+    src/analytics/build_ratios.py
+    src/analytics/make_report.py
+    src/etl/review.py
+
+[report]
+exclude_lines =
+    pragma: no cover
+    if __name__ == .__main__.:

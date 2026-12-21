@@ -1,0 +1,766 @@
+company_id | year | rule | detail | category
+ABB | 2012-12 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+ABB | 2014-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+ABB | 2015-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+ADANIENSOL | 2014-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+ADANIENSOL | 2017-03 | CAGR_ZERO_BASE | revenue 3yr | expected rule handling (not an anomaly)
+ADANIENSOL | 2017-03 | CAGR_ZERO_BASE | pat 3yr | expected rule handling (not an anomaly)
+ADANIENSOL | 2017-03 | CAGR_ZERO_BASE | eps 3yr | expected rule handling (not an anomaly)
+ADANIENSOL | 2018-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+ADANIENSOL | 2018-03 | CAGR_ZERO_BASE | eps 3yr | expected rule handling (not an anomaly)
+ADANIENSOL | 2019-03 | CAGR_ZERO_BASE | revenue 5yr | expected rule handling (not an anomaly)
+ADANIENSOL | 2019-03 | CAGR_ZERO_BASE | pat 5yr | expected rule handling (not an anomaly)
+ADANIENSOL | 2019-03 | CAGR_ZERO_BASE | eps 5yr | expected rule handling (not an anomaly)
+ADANIENSOL | 2020-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+ADANIENSOL | 2020-03 | CAGR_ZERO_BASE | eps 5yr | expected rule handling (not an anomaly)
+ADANIENSOL | 2024-03 | OPM_MISMATCH | computed 34.4 vs source 30.0 | data source issue
+ADANIENSOL | 2024-03 | CAGR_ZERO_BASE | revenue 10yr | expected rule handling (not an anomaly)
+ADANIENSOL | 2024-03 | CAGR_ZERO_BASE | pat 10yr | expected rule handling (not an anomaly)
+ADANIENSOL | 2024-03 | CAGR_ZERO_BASE | eps 10yr | expected rule handling (not an anomaly)
+ADANIENSOL | 2024-09 | CAGR_ZERO_BASE | revenue 10yr | expected rule handling (not an anomaly)
+ADANIENSOL | 2024-09 | CAGR_ZERO_BASE | pat 10yr | expected rule handling (not an anomaly)
+ADANIENSOL | 2024-09 | CAGR_ZERO_BASE | eps 10yr | expected rule handling (not an anomaly)
+ADANIGREEN | 2020-03 | CAGR_BOTH_NEGATIVE | pat 3yr | expected rule handling (not an anomaly)
+ADANIGREEN | 2020-03 | CAGR_ZERO_BASE | eps 3yr | expected rule handling (not an anomaly)
+ADANIGREEN | 2021-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+ADANIGREEN | 2021-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+ADANIGREEN | 2022-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+ADANIGREEN | 2022-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+ADANIGREEN | 2022-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+ADANIGREEN | 2022-03 | CAGR_ZERO_BASE | eps 5yr | expected rule handling (not an anomaly)
+ADANIGREEN | 2023-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+ADANIGREEN | 2023-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+ADANIGREEN | 2023-03 | CAGR_ZERO_BASE | eps 3yr | expected rule handling (not an anomaly)
+ADANIGREEN | 2023-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+ADANIGREEN | 2024-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+ADANIGREEN | 2024-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+ADANIGREEN | 2024-09 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+ADANIGREEN | 2024-09 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2016-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2016-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2017-03 | CAGR_BOTH_NEGATIVE | pat 3yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2017-03 | CAGR_BOTH_NEGATIVE | eps 3yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2018-03 | CAGR_BOTH_NEGATIVE | pat 3yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2018-03 | CAGR_BOTH_NEGATIVE | pat 5yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2018-03 | CAGR_BOTH_NEGATIVE | eps 3yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2018-03 | CAGR_BOTH_NEGATIVE | eps 5yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2019-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2019-03 | CAGR_BOTH_NEGATIVE | pat 5yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2019-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2019-03 | CAGR_BOTH_NEGATIVE | eps 5yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2020-03 | CAGR_BOTH_NEGATIVE | pat 3yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2020-03 | CAGR_BOTH_NEGATIVE | pat 5yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2020-03 | CAGR_BOTH_NEGATIVE | eps 3yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2020-03 | CAGR_BOTH_NEGATIVE | eps 5yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2021-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2021-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2022-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2022-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2022-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2022-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2023-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2023-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2023-03 | CAGR_TURNAROUND | pat 10yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2023-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2023-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2023-03 | CAGR_TURNAROUND | eps 10yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2024-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2024-03 | CAGR_TURNAROUND | pat 10yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2024-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2024-03 | CAGR_TURNAROUND | eps 10yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2024-09 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2024-09 | CAGR_TURNAROUND | pat 10yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2024-09 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2024-09 | CAGR_TURNAROUND | eps 10yr | expected rule handling (not an anomaly)
+AXISBANK | 2013-03 | OPM_MISMATCH | computed 30.6 vs source 1353.0 | data source issue
+AXISBANK | 2014-03 | OPM_MISMATCH | computed 31.5 vs source 2307.0 | data source issue
+AXISBANK | 2015-03 | OPM_MISMATCH | computed 31.4 vs source 3097.0 | data source issue
+AXISBANK | 2016-03 | OPM_MISMATCH | computed 32.6 vs source 3466.0 | data source issue
+AXISBANK | 2017-03 | OPM_MISMATCH | computed 53.5 vs source -5715.0 | data source issue
+AXISBANK | 2018-03 | OPM_MISMATCH | computed 63.1 vs source -10277.0 | data source issue
+AXISBANK | 2019-03 | OPM_MISMATCH | computed 49.4 vs source -5447.0 | data source issue
+AXISBANK | 2020-03 | OPM_MISMATCH | computed 56.0 vs source -9859.0 | data source issue
+AXISBANK | 2021-03 | OPM_MISMATCH | computed 50.1 vs source -2510.0 | data source issue
+AXISBANK | 2022-03 | OPM_MISMATCH | computed 44.5 vs source 3170.0 | data source issue
+AXISBANK | 2023-03 | OPM_MISMATCH | computed 34.2 vs source 13857.0 | data source issue
+AXISBANK | 2024-03 | OPM_MISMATCH | computed 34.7 vs source 11952.0 | data source issue
+BAJAJHLDNG | 2013-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+BAJAJHLDNG | 2014-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+BAJAJHLDNG | 2015-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+BAJAJHLDNG | 2016-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+BAJAJHLDNG | 2017-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+BAJAJHLDNG | 2018-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+BAJAJHLDNG | 2019-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+BAJFINANCE | 2015-03 | OPM_MISMATCH | computed 32.5 vs source 1367.0 | data source issue
+BAJFINANCE | 2016-03 | OPM_MISMATCH | computed 32.3 vs source 1986.0 | data source issue
+BAJFINANCE | 2017-03 | OPM_MISMATCH | computed 32.6 vs source 2867.0 | data source issue
+BAJFINANCE | 2018-03 | OPM_MISMATCH | computed 32.3 vs source 3935.0 | data source issue
+BAJFINANCE | 2019-03 | OPM_MISMATCH | computed 29.5 vs source 6310.0 | data source issue
+BAJFINANCE | 2020-03 | OPM_MISMATCH | computed 34.7 vs source 7608.0 | data source issue
+BAJFINANCE | 2021-03 | OPM_MISMATCH | computed 40.6 vs source 6314.0 | data source issue
+BAJFINANCE | 2022-03 | OPM_MISMATCH | computed 37.5 vs source 9906.0 | data source issue
+BAJFINANCE | 2023-03 | OPM_MISMATCH | computed 30.7 vs source 16018.0 | data source issue
+BAJFINANCE | 2024-03 | OPM_MISMATCH | computed 29.3 vs source 19987.0 | data source issue
+BANKBARODA | 2013-03 | OPM_MISMATCH | computed 30.0 vs source 1006.0 | data source issue
+BANKBARODA | 2014-03 | OPM_MISMATCH | computed 29.8 vs source 809.0 | data source issue
+BANKBARODA | 2015-03 | OPM_MISMATCH | computed 30.0 vs source 902.0 | data source issue
+BANKBARODA | 2016-03 | OPM_MISMATCH | computed 55.4 vs source -11700.0 | data source issue
+BANKBARODA | 2016-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+BANKBARODA | 2016-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+BANKBARODA | 2017-03 | OPM_MISMATCH | computed 43.3 vs source -4372.0 | data source issue
+BANKBARODA | 2018-03 | OPM_MISMATCH | computed 56.7 vs source -9197.0 | data source issue
+BANKBARODA | 2018-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+BANKBARODA | 2018-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+BANKBARODA | 2018-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+BANKBARODA | 2018-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+BANKBARODA | 2019-03 | OPM_MISMATCH | computed 48.8 vs source -5414.0 | data source issue
+BANKBARODA | 2019-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+BANKBARODA | 2019-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+BANKBARODA | 2020-03 | OPM_MISMATCH | computed 51.4 vs source -11728.0 | data source issue
+BANKBARODA | 2021-03 | OPM_MISMATCH | computed 51.2 vs source -6957.0 | data source issue
+BANKBARODA | 2021-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+BANKBARODA | 2021-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+BANKBARODA | 2021-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+BANKBARODA | 2021-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+BANKBARODA | 2022-03 | OPM_MISMATCH | computed 51.1 vs source -2948.0 | data source issue
+BANKBARODA | 2023-03 | OPM_MISMATCH | computed 40.5 vs source 6329.0 | data source issue
+BANKBARODA | 2023-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+BANKBARODA | 2023-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+BANKBARODA | 2024-03 | OPM_MISMATCH | computed 37.5 vs source 4102.0 | data source issue
+BHARTIARTL | 2020-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+BHARTIARTL | 2020-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+BHARTIARTL | 2020-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+BHARTIARTL | 2020-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+BHARTIARTL | 2021-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+BHARTIARTL | 2021-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+BHARTIARTL | 2021-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+BHARTIARTL | 2021-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+BHARTIARTL | 2023-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+BHARTIARTL | 2023-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+BHARTIARTL | 2024-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+BHARTIARTL | 2024-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+BHARTIARTL | 2024-09 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+BHARTIARTL | 2024-09 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+BHEL | 2016-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+BHEL | 2016-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+BHEL | 2019-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+BHEL | 2019-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+BHEL | 2020-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+BHEL | 2020-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+BHEL | 2020-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+BHEL | 2020-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+BHEL | 2021-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+BHEL | 2021-03 | CAGR_BOTH_NEGATIVE | pat 5yr | expected rule handling (not an anomaly)
+BHEL | 2021-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+BHEL | 2021-03 | CAGR_BOTH_NEGATIVE | eps 5yr | expected rule handling (not an anomaly)
+BHEL | 2023-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+BHEL | 2023-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+BHEL | 2024-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+BHEL | 2024-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+BHEL | 2024-09 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+BHEL | 2024-09 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+BOSCHLTD | 2013-12 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+CANBK | 2013-03 | OPM_MISMATCH | computed 21.2 vs source 655.0 | data source issue
+CANBK | 2014-03 | OPM_MISMATCH | computed 24.4 vs source -672.0 | data source issue
+CANBK | 2015-03 | OPM_MISMATCH | computed 23.5 vs source -621.0 | data source issue
+CANBK | 2016-03 | OPM_MISMATCH | computed 40.4 vs source -8008.0 | data source issue
+CANBK | 2016-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+CANBK | 2016-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+CANBK | 2017-03 | OPM_MISMATCH | computed 37.8 vs source -5775.0 | data source issue
+CANBK | 2018-03 | OPM_MISMATCH | computed 61.9 vs source -13350.0 | data source issue
+CANBK | 2018-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+CANBK | 2018-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+CANBK | 2018-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+CANBK | 2018-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+CANBK | 2019-03 | OPM_MISMATCH | computed 56.7 vs source -11590.0 | data source issue
+CANBK | 2019-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+CANBK | 2019-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+CANBK | 2020-03 | OPM_MISMATCH | computed 53.9 vs source -12867.0 | data source issue
+CANBK | 2020-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+CANBK | 2020-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+CANBK | 2020-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+CANBK | 2020-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+CANBK | 2021-03 | OPM_MISMATCH | computed 61.8 vs source -18367.0 | data source issue
+CANBK | 2021-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+CANBK | 2021-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+CANBK | 2021-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+CANBK | 2021-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+CANBK | 2022-03 | OPM_MISMATCH | computed 58.4 vs source -13657.0 | data source issue
+CANBK | 2023-03 | OPM_MISMATCH | computed 49.8 vs source -9877.0 | data source issue
+CANBK | 2023-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+CANBK | 2023-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+CANBK | 2023-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+CANBK | 2023-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+CANBK | 2024-03 | OPM_MISMATCH | computed 41.8 vs source -7745.0 | data source issue
+CHOLAFIN | 2013-03 | OPM_MISMATCH | computed 26.8 vs source 472.0 | data source issue
+CHOLAFIN | 2014-03 | OPM_MISMATCH | computed 28.4 vs source 578.0 | data source issue
+CHOLAFIN | 2015-03 | OPM_MISMATCH | computed 28.6 vs source 696.0 | data source issue
+CHOLAFIN | 2015-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+CHOLAFIN | 2016-03 | OPM_MISMATCH | computed 30.0 vs source 899.0 | data source issue
+CHOLAFIN | 2017-03 | OPM_MISMATCH | computed 28.2 vs source 1143.0 | data source issue
+CHOLAFIN | 2018-03 | OPM_MISMATCH | computed 26.1 vs source 1451.0 | data source issue
+CHOLAFIN | 2018-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+CHOLAFIN | 2019-03 | OPM_MISMATCH | computed 23.0 vs source 1888.0 | data source issue
+CHOLAFIN | 2020-03 | OPM_MISMATCH | computed 27.8 vs source 1699.0 | data source issue
+CHOLAFIN | 2020-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+CHOLAFIN | 2021-03 | OPM_MISMATCH | computed 30.4 vs source 2094.0 | data source issue
+CHOLAFIN | 2022-03 | OPM_MISMATCH | computed 28.8 vs source 2924.0 | data source issue
+CHOLAFIN | 2023-03 | OPM_MISMATCH | computed 28.1 vs source 3515.0 | data source issue
+CHOLAFIN | 2024-03 | OPM_MISMATCH | computed 28.1 vs source 4548.0 | data source issue
+CIPLA | 2013-03 | OPM_MISMATCH | computed 73.3 vs source 2214.0 | data source issue
+CIPLA | 2014-03 | OPM_MISMATCH | computed 78.9 vs source 2147.0 | data source issue
+CIPLA | 2015-03 | OPM_MISMATCH | computed 80.9 vs source 2163.0 | data source issue
+CIPLA | 2016-03 | OPM_MISMATCH | computed 82.0 vs source 2480.0 | data source issue
+CIPLA | 2017-03 | OPM_MISMATCH | computed 82.7 vs source 2496.0 | data source issue
+CIPLA | 2018-03 | OPM_MISMATCH | computed 81.3 vs source 2826.0 | data source issue
+CIPLA | 2019-03 | OPM_MISMATCH | computed 81.1 vs source 3097.0 | data source issue
+CIPLA | 2020-03 | OPM_MISMATCH | computed 81.3 vs source 3206.0 | data source issue
+CIPLA | 2021-03 | OPM_MISMATCH | computed 77.8 vs source 4252.0 | data source issue
+CIPLA | 2022-03 | OPM_MISMATCH | computed 79.1 vs source 4553.0 | data source issue
+CIPLA | 2023-03 | OPM_MISMATCH | computed 77.9 vs source 5027.0 | data source issue
+CIPLA | 2024-03 | OPM_MISMATCH | computed 75.6 vs source 6291.0 | data source issue
+COALINDIA | 2013-03 | OPM_MISMATCH | computed 73.5 vs source 18087.0 | data source issue
+COALINDIA | 2014-03 | OPM_MISMATCH | computed 74.8 vs source 17766.0 | data source issue
+COALINDIA | 2015-03 | OPM_MISMATCH | computed 76.6 vs source 17343.0 | data source issue
+COALINDIA | 2016-03 | OPM_MISMATCH | computed 76.0 vs source 18714.0 | data source issue
+COALINDIA | 2017-03 | OPM_MISMATCH | computed 84.1 vs source 12448.0 | data source issue
+COALINDIA | 2018-03 | OPM_MISMATCH | computed 89.1 vs source 9288.0 | data source issue
+COALINDIA | 2019-03 | OPM_MISMATCH | computed 74.9 vs source 25007.0 | data source issue
+COALINDIA | 2020-03 | OPM_MISMATCH | computed 77.5 vs source 21581.0 | data source issue
+COALINDIA | 2021-03 | OPM_MISMATCH | computed 79.3 vs source 18628.0 | data source issue
+COALINDIA | 2022-03 | OPM_MISMATCH | computed 77.5 vs source 24721.0 | data source issue
+COALINDIA | 2023-03 | OPM_MISMATCH | computed 68.0 vs source 44232.0 | data source issue
+COALINDIA | 2024-03 | OPM_MISMATCH | computed 66.3 vs source 47971.0 | data source issue
+DLF | 2020-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+DLF | 2020-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+DLF | 2020-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+DLF | 2020-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+DLF | 2023-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+DLF | 2023-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+GODREJCP | 2024-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+GODREJCP | 2024-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+GODREJCP | 2024-03 | CAGR_DECLINE_TO_LOSS | pat 10yr | expected rule handling (not an anomaly)
+GODREJCP | 2024-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+GODREJCP | 2024-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+GODREJCP | 2024-03 | CAGR_DECLINE_TO_LOSS | eps 10yr | expected rule handling (not an anomaly)
+GODREJCP | 2024-09 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+GODREJCP | 2024-09 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+GODREJCP | 2024-09 | CAGR_DECLINE_TO_LOSS | pat 10yr | expected rule handling (not an anomaly)
+GODREJCP | 2024-09 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+GODREJCP | 2024-09 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+GODREJCP | 2024-09 | CAGR_DECLINE_TO_LOSS | eps 10yr | expected rule handling (not an anomaly)
+HDFCBANK | 2013-03 | OPM_MISMATCH | computed 35.2 vs source 3534.0 | data source issue
+HDFCBANK | 2014-03 | OPM_MISMATCH | computed 31.7 vs source 5602.0 | data source issue
+HDFCBANK | 2015-03 | OPM_MISMATCH | computed 31.9 vs source 7214.0 | data source issue
+HDFCBANK | 2016-03 | OPM_MISMATCH | computed 31.8 vs source 9037.0 | data source issue
+HDFCBANK | 2017-03 | OPM_MISMATCH | computed 32.6 vs source 11374.0 | data source issue
+HDFCBANK | 2018-03 | OPM_MISMATCH | computed 34.6 vs source 13374.0 | data source issue
+HDFCBANK | 2019-03 | OPM_MISMATCH | computed 33.1 vs source 16592.0 | data source issue
+HDFCBANK | 2020-03 | OPM_MISMATCH | computed 37.2 vs source 14593.0 | data source issue
+HDFCBANK | 2021-03 | OPM_MISMATCH | computed 40.8 vs source 16848.0 | data source issue
+HDFCBANK | 2022-03 | OPM_MISMATCH | computed 41.6 vs source 20795.0 | data source issue
+HDFCBANK | 2023-03 | OPM_MISMATCH | computed 36.9 vs source 29932.0 | data source issue
+HDFCBANK | 2024-03 | OPM_MISMATCH | computed 61.4 vs source -44685.0 | data source issue
+HDFCLIFE | 2013-03 | OPM_MISMATCH | computed 96.3 vs source 525.0 | data source issue
+HDFCLIFE | 2014-03 | OPM_MISMATCH | computed 96.5 vs source 605.0 | data source issue
+HDFCLIFE | 2015-03 | OPM_MISMATCH | computed 96.8 vs source 874.0 | data source issue
+HDFCLIFE | 2016-03 | OPM_MISMATCH | computed 94.7 vs source 953.0 | data source issue
+HDFCLIFE | 2017-03 | OPM_MISMATCH | computed 96.8 vs source 972.0 | data source issue
+HDFCLIFE | 2018-03 | OPM_MISMATCH | computed 96.7 vs source 1074.0 | data source issue
+HDFCLIFE | 2019-03 | OPM_MISMATCH | computed 96.9 vs source 1215.0 | data source issue
+HDFCLIFE | 2020-03 | OPM_MISMATCH | computed 96.1 vs source 1141.0 | data source issue
+HDFCLIFE | 2021-03 | OPM_MISMATCH | computed 98.3 vs source 1235.0 | data source issue
+HDFCLIFE | 2022-03 | OPM_MISMATCH | computed 98.8 vs source 778.0 | data source issue
+HDFCLIFE | 2023-03 | OPM_MISMATCH | computed 99.9 vs source 80.0 | data source issue
+HDFCLIFE | 2024-03 | OPM_MISMATCH | computed 99.5 vs source 531.0 | data source issue
+HEROMOTOCO | 2014-03 | OPM_MISMATCH | computed 85.9 vs source 3553.0 | data source issue
+HEROMOTOCO | 2015-03 | OPM_MISMATCH | computed 87.2 vs source 3520.0 | data source issue
+HEROMOTOCO | 2016-03 | OPM_MISMATCH | computed 84.5 vs source 4424.0 | data source issue
+HEROMOTOCO | 2017-03 | OPM_MISMATCH | computed 84.0 vs source 4585.0 | data source issue
+HEROMOTOCO | 2018-03 | OPM_MISMATCH | computed 83.6 vs source 5334.0 | data source issue
+HEROMOTOCO | 2019-03 | OPM_MISMATCH | computed 85.2 vs source 5025.0 | data source issue
+HEROMOTOCO | 2020-03 | OPM_MISMATCH | computed 86.1 vs source 4070.0 | data source issue
+HEROMOTOCO | 2021-03 | OPM_MISMATCH | computed 86.9 vs source 4058.0 | data source issue
+HEROMOTOCO | 2022-03 | OPM_MISMATCH | computed 89.0 vs source 3256.0 | data source issue
+HEROMOTOCO | 2023-03 | OPM_MISMATCH | computed 88.0 vs source 4099.0 | data source issue
+HEROMOTOCO | 2024-03 | OPM_MISMATCH | computed 86.1 vs source 5235.0 | data source issue
+HINDALCO | 2013-03 | OPM_MISMATCH | computed 90.4 vs source 7699.0 | data source issue
+HINDALCO | 2014-03 | OPM_MISMATCH | computed 90.9 vs source 8024.0 | data source issue
+HINDALCO | 2015-03 | OPM_MISMATCH | computed 91.5 vs source 8844.0 | data source issue
+HINDALCO | 2016-03 | OPM_MISMATCH | computed 92.1 vs source 7778.0 | data source issue
+HINDALCO | 2016-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+HINDALCO | 2016-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+HINDALCO | 2017-03 | OPM_MISMATCH | computed 87.7 vs source 12317.0 | data source issue
+HINDALCO | 2018-03 | OPM_MISMATCH | computed 88.1 vs source 13695.0 | data source issue
+HINDALCO | 2019-03 | OPM_MISMATCH | computed 88.1 vs source 15511.0 | data source issue
+HINDALCO | 2019-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+HINDALCO | 2019-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+HINDALCO | 2020-03 | OPM_MISMATCH | computed 87.9 vs source 14306.0 | data source issue
+HINDALCO | 2021-03 | OPM_MISMATCH | computed 86.7 vs source 17559.0 | data source issue
+HINDALCO | 2021-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+HINDALCO | 2021-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+HINDALCO | 2022-03 | OPM_MISMATCH | computed 85.5 vs source 28347.0 | data source issue
+HINDALCO | 2023-03 | OPM_MISMATCH | computed 89.8 vs source 22666.0 | data source issue
+HINDALCO | 2024-03 | OPM_MISMATCH | computed 88.9 vs source 23872.0 | data source issue
+HINDUNILVR | 2013-03 | OPM_MISMATCH | computed 84.4 vs source 4220.0 | data source issue
+HINDUNILVR | 2014-03 | OPM_MISMATCH | computed 83.7 vs source 4759.0 | data source issue
+HINDUNILVR | 2015-03 | OPM_MISMATCH | computed 83.1 vs source 5412.0 | data source issue
+HINDUNILVR | 2016-03 | OPM_MISMATCH | computed 81.6 vs source 5910.0 | data source issue
+HINDUNILVR | 2017-03 | OPM_MISMATCH | computed 80.9 vs source 6328.0 | data source issue
+HINDUNILVR | 2018-03 | OPM_MISMATCH | computed 78.9 vs source 7499.0 | data source issue
+HINDUNILVR | 2019-03 | OPM_MISMATCH | computed 77.4 vs source 8880.0 | data source issue
+HINDUNILVR | 2020-03 | OPM_MISMATCH | computed 75.2 vs source 9861.0 | data source issue
+HINDUNILVR | 2021-03 | OPM_MISMATCH | computed 75.3 vs source 11626.0 | data source issue
+HINDUNILVR | 2022-03 | OPM_MISMATCH | computed 75.5 vs source 12857.0 | data source issue
+HINDUNILVR | 2023-03 | OPM_MISMATCH | computed 76.6 vs source 14147.0 | data source issue
+HINDUNILVR | 2024-03 | OPM_MISMATCH | computed 76.3 vs source 14659.0 | data source issue
+ICICIBANK | 2013-03 | OPM_MISMATCH | computed 70.6 vs source -15085.0 | data source issue
+ICICIBANK | 2014-03 | OPM_MISMATCH | computed 66.4 vs source -13084.0 | data source issue
+ICICIBANK | 2015-03 | OPM_MISMATCH | computed 70.5 vs source -16120.0 | data source issue
+ICICIBANK | 2016-03 | OPM_MISMATCH | computed 88.1 vs source -26955.0 | data source issue
+ICICIBANK | 2017-03 | OPM_MISMATCH | computed 104.8 vs source -37737.0 | data source issue
+ICICIBANK | 2018-03 | OPM_MISMATCH | computed 117.1 vs source -44906.0 | data source issue
+ICICIBANK | 2019-03 | OPM_MISMATCH | computed 116.4 vs source -50971.0 | data source issue
+ICICIBANK | 2020-03 | OPM_MISMATCH | computed 100.6 vs source -45190.0 | data source issue
+ICICIBANK | 2021-03 | OPM_MISMATCH | computed 102.4 vs source -44805.0 | data source issue
+ICICIBANK | 2022-03 | OPM_MISMATCH | computed 84.7 vs source -26558.0 | data source issue
+ICICIBANK | 2023-03 | OPM_MISMATCH | computed 72.6 vs source -17341.0 | data source issue
+ICICIBANK | 2024-03 | OPM_MISMATCH | computed 62.4 vs source -14152.0 | data source issue
+ICICIGI | 2013-03 | OPM_MISMATCH | computed 104.5 vs source -178.0 | data source issue
+ICICIGI | 2014-03 | OPM_MISMATCH | computed 105.2 vs source -225.0 | data source issue
+ICICIGI | 2015-03 | OPM_MISMATCH | computed 105.2 vs source -221.0 | data source issue
+ICICIGI | 2016-03 | OPM_MISMATCH | computed 87.3 vs source 764.0 | data source issue
+ICICIGI | 2016-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+ICICIGI | 2017-03 | OPM_MISMATCH | computed 87.8 vs source 919.0 | data source issue
+ICICIGI | 2018-03 | OPM_MISMATCH | computed 103.8 vs source -262.0 | data source issue
+ICICIGI | 2019-03 | OPM_MISMATCH | computed 85.0 vs source 1669.0 | data source issue
+ICICIGI | 2020-03 | OPM_MISMATCH | computed 84.6 vs source 1772.0 | data source issue
+ICICIGI | 2021-03 | OPM_MISMATCH | computed 83.0 vs source 2072.0 | data source issue
+ICICIGI | 2022-03 | OPM_MISMATCH | computed 93.7 vs source 1016.0 | data source issue
+ICICIGI | 2023-03 | OPM_MISMATCH | computed 92.9 vs source 1264.0 | data source issue
+ICICIGI | 2024-03 | OPM_MISMATCH | computed 87.4 vs source 2577.0 | data source issue
+ICICIPRULI | 2013-03 | OPM_MISMATCH | computed 96.3 vs source 745.0 | data source issue
+ICICIPRULI | 2014-03 | OPM_MISMATCH | computed 93.1 vs source 1504.0 | data source issue
+ICICIPRULI | 2015-03 | OPM_MISMATCH | computed 95.2 vs source 1655.0 | data source issue
+ICICIPRULI | 2016-03 | OPM_MISMATCH | computed 91.2 vs source 1842.0 | data source issue
+ICICIPRULI | 2016-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+ICICIPRULI | 2017-03 | OPM_MISMATCH | computed 95.2 vs source 1806.0 | data source issue
+ICICIPRULI | 2018-03 | OPM_MISMATCH | computed 95.4 vs source 1771.0 | data source issue
+ICICIPRULI | 2019-03 | OPM_MISMATCH | computed 98.7 vs source 541.0 | data source issue
+ICICIPRULI | 2020-03 | OPM_MISMATCH | computed 101.5 vs source -319.0 | data source issue
+ICICIPRULI | 2021-03 | OPM_MISMATCH | computed 100.5 vs source -390.0 | data source issue
+ICICIPRULI | 2022-03 | OPM_MISMATCH | computed 103.4 vs source -2163.0 | data source issue
+ICICIPRULI | 2023-03 | OPM_MISMATCH | computed 103.5 vs source -1757.0 | data source issue
+ICICIPRULI | 2024-03 | OPM_MISMATCH | computed 102.0 vs source -1829.0 | data source issue
+INDIGO | 2013-03 | OPM_MISMATCH | computed 90.7 vs source 855.0 | data source issue
+INDIGO | 2014-03 | OPM_MISMATCH | computed 96.1 vs source 433.0 | data source issue
+INDIGO | 2015-03 | OPM_MISMATCH | computed 86.3 vs source 1904.0 | data source issue
+INDIGO | 2016-03 | OPM_MISMATCH | computed 80.4 vs source 3164.0 | data source issue
+INDIGO | 2017-03 | OPM_MISMATCH | computed 88.1 vs source 2219.0 | data source issue
+INDIGO | 2018-03 | OPM_MISMATCH | computed 86.8 vs source 3030.0 | data source issue
+INDIGO | 2019-03 | OPM_MISMATCH | computed 100.5 vs source -151.0 | data source issue
+INDIGO | 2020-03 | OPM_MISMATCH | computed 88.6 vs source 4069.0 | data source issue
+INDIGO | 2020-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+INDIGO | 2020-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+INDIGO | 2020-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+INDIGO | 2020-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+INDIGO | 2021-03 | OPM_MISMATCH | computed 100.0 vs source 2.0 | data source issue
+INDIGO | 2021-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+INDIGO | 2021-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+INDIGO | 2021-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+INDIGO | 2021-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+INDIGO | 2022-03 | OPM_MISMATCH | computed 97.8 vs source 558.0 | data source issue
+INDIGO | 2022-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+INDIGO | 2022-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+INDIGO | 2022-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+INDIGO | 2022-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+INDIGO | 2023-03 | OPM_MISMATCH | computed 88.0 vs source 6521.0 | data source issue
+INDIGO | 2023-03 | CAGR_BOTH_NEGATIVE | pat 3yr | expected rule handling (not an anomaly)
+INDIGO | 2023-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+INDIGO | 2023-03 | CAGR_DECLINE_TO_LOSS | pat 10yr | expected rule handling (not an anomaly)
+INDIGO | 2023-03 | CAGR_BOTH_NEGATIVE | eps 3yr | expected rule handling (not an anomaly)
+INDIGO | 2023-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+INDIGO | 2023-03 | CAGR_DECLINE_TO_LOSS | eps 10yr | expected rule handling (not an anomaly)
+INDIGO | 2024-03 | OPM_MISMATCH | computed 76.3 vs source 16331.0 | data source issue
+INDIGO | 2024-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+INDIGO | 2024-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+INDIGO | 2024-09 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+INDIGO | 2024-09 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+INDUSINDBK | 2013-03 | OPM_MISMATCH | computed 27.9 vs source 286.0 | data source issue
+INDUSINDBK | 2014-03 | OPM_MISMATCH | computed 31.0 vs source 335.0 | data source issue
+INDUSINDBK | 2015-03 | OPM_MISMATCH | computed 32.3 vs source 288.0 | data source issue
+INDUSINDBK | 2016-03 | OPM_MISMATCH | computed 35.3 vs source 329.0 | data source issue
+INDUSINDBK | 2017-03 | OPM_MISMATCH | computed 39.5 vs source 379.0 | data source issue
+INDUSINDBK | 2018-03 | OPM_MISMATCH | computed 37.9 vs source 942.0 | data source issue
+INDUSINDBK | 2019-03 | OPM_MISMATCH | computed 41.7 vs source -437.0 | data source issue
+INDUSINDBK | 2020-03 | OPM_MISMATCH | computed 43.8 vs source -553.0 | data source issue
+INDUSINDBK | 2021-03 | OPM_MISMATCH | computed 55.2 vs source -2469.0 | data source issue
+INDUSINDBK | 2022-03 | OPM_MISMATCH | computed 51.4 vs source -839.0 | data source issue
+INDUSINDBK | 2023-03 | OPM_MISMATCH | computed 42.7 vs source 2067.0 | data source issue
+INDUSINDBK | 2024-03 | OPM_MISMATCH | computed 38.6 vs source 2978.0 | data source issue
+INFY | 2016-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+INFY | 2017-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+INFY | 2018-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+INFY | 2019-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+IOC | 2020-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+IOC | 2020-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+IOC | 2020-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+IOC | 2020-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+IOC | 2023-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+IOC | 2023-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+IRCTC | 2015-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+IRCTC | 2016-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+JINDALSTEL | 2016-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2016-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2017-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2017-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2018-03 | CAGR_BOTH_NEGATIVE | pat 3yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2018-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2018-03 | CAGR_BOTH_NEGATIVE | eps 3yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2018-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2019-03 | CAGR_BOTH_NEGATIVE | pat 3yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2019-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2019-03 | CAGR_BOTH_NEGATIVE | eps 3yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2019-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2020-03 | CAGR_BOTH_NEGATIVE | pat 3yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2020-03 | CAGR_BOTH_NEGATIVE | pat 5yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2020-03 | CAGR_BOTH_NEGATIVE | eps 3yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2020-03 | CAGR_BOTH_NEGATIVE | eps 5yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2021-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2021-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2021-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2021-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2022-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2022-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2022-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2022-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2023-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2023-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2023-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2023-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2024-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2024-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2024-09 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+JINDALSTEL | 2024-09 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+JIOFIN | 2023-03 | OPM_MISMATCH | computed 86.7 vs source 88.0 | data source issue
+JIOFIN | 2023-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+JSWENERGY | 2018-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+JSWENERGY | 2018-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+JSWENERGY | 2021-03 | CAGR_ZERO_BASE | eps 3yr | expected rule handling (not an anomaly)
+JSWENERGY | 2023-03 | CAGR_ZERO_BASE | eps 5yr | expected rule handling (not an anomaly)
+JSWSTEEL | 2016-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+JSWSTEEL | 2016-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+JSWSTEEL | 2019-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+JSWSTEEL | 2019-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+JSWSTEEL | 2021-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+JSWSTEEL | 2021-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+KOTAKBANK | 2013-03 | OPM_MISMATCH | computed 60.9 vs source -1789.0 | data source issue
+KOTAKBANK | 2014-03 | OPM_MISMATCH | computed 58.8 vs source -1379.0 | data source issue
+KOTAKBANK | 2015-03 | OPM_MISMATCH | computed 73.0 vs source -3366.0 | data source issue
+KOTAKBANK | 2016-03 | OPM_MISMATCH | computed 56.6 vs source -2263.0 | data source issue
+KOTAKBANK | 2017-03 | OPM_MISMATCH | computed 66.4 vs source -3965.0 | data source issue
+KOTAKBANK | 2018-03 | OPM_MISMATCH | computed 66.9 vs source -4141.0 | data source issue
+KOTAKBANK | 2019-03 | OPM_MISMATCH | computed 66.2 vs source -5114.0 | data source issue
+KOTAKBANK | 2020-03 | OPM_MISMATCH | computed 67.4 vs source -5005.0 | data source issue
+KOTAKBANK | 2021-03 | OPM_MISMATCH | computed 90.8 vs source -9958.0 | data source issue
+KOTAKBANK | 2022-03 | OPM_MISMATCH | computed 91.0 vs source -8512.0 | data source issue
+KOTAKBANK | 2023-03 | OPM_MISMATCH | computed 79.4 vs source -5746.0 | data source issue
+KOTAKBANK | 2024-03 | OPM_MISMATCH | computed 83.7 vs source -13382.0 | data source issue
+LICI | 2019-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+LICI | 2020-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+LICI | 2021-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+LICI | 2022-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+M&M | 2020-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+M&M | 2020-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+M&M | 2023-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+NAUKRI | 2017-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+NAUKRI | 2017-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+NAUKRI | 2018-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+NAUKRI | 2020-03 | CAGR_BOTH_NEGATIVE | pat 3yr | expected rule handling (not an anomaly)
+NAUKRI | 2020-03 | CAGR_BOTH_NEGATIVE | pat 5yr | expected rule handling (not an anomaly)
+NAUKRI | 2020-03 | CAGR_BOTH_NEGATIVE | eps 3yr | expected rule handling (not an anomaly)
+NAUKRI | 2020-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+NAUKRI | 2022-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+NAUKRI | 2022-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+NAUKRI | 2023-03 | CAGR_BOTH_NEGATIVE | pat 3yr | expected rule handling (not an anomaly)
+NAUKRI | 2023-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+NAUKRI | 2023-03 | CAGR_DECLINE_TO_LOSS | pat 10yr | expected rule handling (not an anomaly)
+NAUKRI | 2023-03 | CAGR_BOTH_NEGATIVE | eps 3yr | expected rule handling (not an anomaly)
+NAUKRI | 2023-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+NAUKRI | 2023-03 | CAGR_DECLINE_TO_LOSS | eps 10yr | expected rule handling (not an anomaly)
+PNB | 2016-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+PNB | 2016-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+PNB | 2018-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+PNB | 2018-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+PNB | 2018-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+PNB | 2018-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+PNB | 2019-03 | CAGR_BOTH_NEGATIVE | pat 3yr | expected rule handling (not an anomaly)
+PNB | 2019-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+PNB | 2019-03 | CAGR_BOTH_NEGATIVE | eps 3yr | expected rule handling (not an anomaly)
+PNB | 2019-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+PNB | 2021-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+PNB | 2021-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+PNB | 2021-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+PNB | 2021-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+PNB | 2022-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+PNB | 2022-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+PNB | 2023-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+PNB | 2023-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+PNB | 2024-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+PNB | 2024-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+SBILIFE | 2020-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+SBILIFE | 2021-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+SBILIFE | 2022-03 | DEBT_FREE_ICR | interest = 0, ICR None, label Debt Free | expected rule handling (not an anomaly)
+SBIN | 2017-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+SBIN | 2017-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+SBIN | 2018-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+SBIN | 2018-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+SBIN | 2018-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+SBIN | 2018-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+SBIN | 2020-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+SBIN | 2020-03 | CAGR_ZERO_BASE | eps 3yr | expected rule handling (not an anomaly)
+SBIN | 2021-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+SBIN | 2021-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+SBIN | 2022-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+SBIN | 2022-03 | CAGR_ZERO_BASE | eps 5yr | expected rule handling (not an anomaly)
+SBIN | 2023-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+SBIN | 2023-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+SUNPHARMA | 2024-03 | OPM_MISMATCH | computed 26.8 vs source 28.0 | data source issue
+TATACONSUM | 2016-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+TATACONSUM | 2016-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+TATACONSUM | 2019-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+TATACONSUM | 2019-03 | CAGR_ZERO_BASE | eps 3yr | expected rule handling (not an anomaly)
+TATACONSUM | 2021-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+TATACONSUM | 2021-03 | CAGR_ZERO_BASE | eps 5yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2019-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2019-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2019-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2019-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2020-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2020-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2020-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2020-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2021-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2021-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2021-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2021-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2022-03 | CAGR_BOTH_NEGATIVE | pat 3yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2022-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2022-03 | CAGR_BOTH_NEGATIVE | eps 3yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2022-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2023-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2023-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2024-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2024-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2024-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2024-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2024-09 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2024-09 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2024-09 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+TATAMOTORS | 2024-09 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+TATAPOWER | 2016-03 | CAGR_ZERO_BASE | eps 3yr | expected rule handling (not an anomaly)
+TATAPOWER | 2017-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+TATAPOWER | 2018-03 | CAGR_ZERO_BASE | eps 5yr | expected rule handling (not an anomaly)
+TATAPOWER | 2019-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+TATAPOWER | 2023-03 | CAGR_ZERO_BASE | eps 10yr | expected rule handling (not an anomaly)
+TATAPOWER | 2024-03 | CAGR_TURNAROUND | eps 10yr | expected rule handling (not an anomaly)
+TATAPOWER | 2024-09 | CAGR_TURNAROUND | eps 10yr | expected rule handling (not an anomaly)
+TATASTEEL | 2016-03 | CAGR_BOTH_NEGATIVE | pat 3yr | expected rule handling (not an anomaly)
+TATASTEEL | 2016-03 | CAGR_BOTH_NEGATIVE | eps 3yr | expected rule handling (not an anomaly)
+TATASTEEL | 2017-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+TATASTEEL | 2017-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+TATASTEEL | 2018-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+TATASTEEL | 2018-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+TATASTEEL | 2018-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+TATASTEEL | 2018-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+TATASTEEL | 2019-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+TATASTEEL | 2019-03 | CAGR_ZERO_BASE | eps 3yr | expected rule handling (not an anomaly)
+TATASTEEL | 2020-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+TATASTEEL | 2020-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+TATASTEEL | 2020-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+TATASTEEL | 2020-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+TATASTEEL | 2021-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+TATASTEEL | 2021-03 | CAGR_ZERO_BASE | eps 5yr | expected rule handling (not an anomaly)
+TATASTEEL | 2022-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+TATASTEEL | 2022-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+TATASTEEL | 2023-03 | CAGR_TURNAROUND | pat 10yr | expected rule handling (not an anomaly)
+TATASTEEL | 2023-03 | CAGR_TURNAROUND | eps 10yr | expected rule handling (not an anomaly)
+TATASTEEL | 2024-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+TATASTEEL | 2024-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+TATASTEEL | 2024-03 | CAGR_DECLINE_TO_LOSS | pat 10yr | expected rule handling (not an anomaly)
+TATASTEEL | 2024-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+TATASTEEL | 2024-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+TATASTEEL | 2024-03 | CAGR_DECLINE_TO_LOSS | eps 10yr | expected rule handling (not an anomaly)
+TATASTEEL | 2024-09 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+TATASTEEL | 2024-09 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+TATASTEEL | 2024-09 | CAGR_DECLINE_TO_LOSS | pat 10yr | expected rule handling (not an anomaly)
+TATASTEEL | 2024-09 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+TATASTEEL | 2024-09 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+TATASTEEL | 2024-09 | CAGR_DECLINE_TO_LOSS | eps 10yr | expected rule handling (not an anomaly)
+TRENT | 2016-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+TRENT | 2016-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+TRENT | 2017-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+TRENT | 2017-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+TRENT | 2018-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+TRENT | 2018-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+TRENT | 2019-03 | CAGR_TURNAROUND | pat 5yr | expected rule handling (not an anomaly)
+TRENT | 2019-03 | CAGR_TURNAROUND | eps 5yr | expected rule handling (not an anomaly)
+TRENT | 2021-03 | CAGR_DECLINE_TO_LOSS | pat 3yr | expected rule handling (not an anomaly)
+TRENT | 2021-03 | CAGR_DECLINE_TO_LOSS | pat 5yr | expected rule handling (not an anomaly)
+TRENT | 2021-03 | CAGR_DECLINE_TO_LOSS | eps 3yr | expected rule handling (not an anomaly)
+TRENT | 2021-03 | CAGR_DECLINE_TO_LOSS | eps 5yr | expected rule handling (not an anomaly)
+TRENT | 2023-03 | CAGR_TURNAROUND | pat 10yr | expected rule handling (not an anomaly)
+TRENT | 2023-03 | CAGR_TURNAROUND | eps 10yr | expected rule handling (not an anomaly)
+TRENT | 2024-03 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+TRENT | 2024-03 | CAGR_TURNAROUND | pat 10yr | expected rule handling (not an anomaly)
+TRENT | 2024-03 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+TRENT | 2024-03 | CAGR_TURNAROUND | eps 10yr | expected rule handling (not an anomaly)
+TRENT | 2024-09 | CAGR_TURNAROUND | pat 3yr | expected rule handling (not an anomaly)
+TRENT | 2024-09 | CAGR_TURNAROUND | pat 10yr | expected rule handling (not an anomaly)
+TRENT | 2024-09 | CAGR_TURNAROUND | eps 3yr | expected rule handling (not an anomaly)
+TRENT | 2024-09 | CAGR_TURNAROUND | eps 10yr | expected rule handling (not an anomaly)
+ADANIPOWER | 2017-03 | EXTREME_RETURN | ROE -205.79999999999998 ROCE 5.962079157955447 (tiny equity base) | data source issue
+ADANIPOWER | 2018-03 | EXTREME_RETURN | ROE -236.55793025871765 ROCE 5.09455736728464 (tiny equity base) | data source issue
+BEL | 2013-03 | EXTREME_RETURN | ROE 15183.333333333334 ROCE 1776.6666666666665 (tiny equity base) | data source issue
+BEL | 2014-03 | EXTREME_RETURN | ROE 13600.0 ROCE 2767.8571428571427 (tiny equity base) | data source issue
+BEL | 2015-03 | EXTREME_RETURN | ROE 17100.0 ROCE 3069.6969696969695 (tiny equity base) | data source issue
+BEL | 2016-03 | EXTREME_RETURN | ROE 11141.666666666668 ROCE 3245.945945945946 (tiny equity base) | data source issue
+BEL | 2017-03 | EXTREME_RETURN | ROE 10153.333333333334 ROCE 3590.9090909090905 (tiny equity base) | data source issue
+BEL | 2018-03 | EXTREME_RETURN | ROE 4616.129032258064 ROCE 2236.7088607594937 (tiny equity base) | data source issue
+BEL | 2019-03 | EXTREME_RETURN | ROE 3851.020408163265 ROCE 2678.125 (tiny equity base) | data source issue
+BEL | 2020-03 | EXTREME_RETURN | ROE 3318.181818181818 ROCE 2411.111111111111 (tiny equity base) | data source issue
+BEL | 2021-03 | EXTREME_RETURN | ROE 3559.322033898305 ROCE 2617.5925925925926 (tiny equity base) | data source issue
+BEL | 2022-03 | EXTREME_RETURN | ROE 3478.260869565217 ROCE 2317.3228346456694 (tiny equity base) | data source issue
+BEL | 2023-03 | EXTREME_RETURN | ROE 3981.333333333333 ROCE 3211.4035087719303 (tiny equity base) | data source issue
+BEL | 2024-03 | EXTREME_RETURN | ROE 4744.047619047619 ROCE 3628.3464566929133 (tiny equity base) | data source issue
+COALINDIA | 2017-03 | EXTREME_RETURN | ROE 37.84974304592544 ROCE 228.13090222286792 (tiny equity base) | data source issue
+COALINDIA | 2018-03 | EXTREME_RETURN | ROE 34.87957181088314 ROCE 335.6649475041444 (tiny equity base) | data source issue
+COALINDIA | 2019-03 | EXTREME_RETURN | ROE 66.01398601398601 ROCE 248.13884528170243 (tiny equity base) | data source issue
+HAL | 2016-03 | EXTREME_RETURN | ROE 1664.9999999999998 ROCE 1170.2898550724638 (tiny equity base) | data source issue
+HAL | 2017-03 | EXTREME_RETURN | ROE 1966.9172932330828 ROCE 1892.5925925925928 (tiny equity base) | data source issue
+HAL | 2018-03 | EXTREME_RETURN | ROE 1528.4615384615386 ROCE 1889.4736842105265 (tiny equity base) | data source issue
+HAL | 2019-03 | EXTREME_RETURN | ROE 1763.9097744360904 ROCE 2514.1843971631206 (tiny equity base) | data source issue
+HAL | 2020-03 | EXTREME_RETURN | ROE 2059.4202898550725 ROCE 2772.8571428571427 (tiny equity base) | data source issue
+HAL | 2021-03 | EXTREME_RETURN | ROE 2249.3055555555557 ROCE 2789.3333333333335 (tiny equity base) | data source issue
+HAL | 2022-03 | EXTREME_RETURN | ROE 3324.183006535948 ROCE 2612.121212121212 (tiny equity base) | data source issue
+HAL | 2023-03 | EXTREME_RETURN | ROE 3283.050847457627 ROCE 2180.8035714285716 (tiny equity base) | data source issue
+HAL | 2024-03 | EXTREME_RETURN | ROE 3816.5829145728644 ROCE 2590.993788819876 (tiny equity base) | data source issue
+HDFCLIFE | 2013-03 | EXTREME_RETURN | ROE 33.43305908750935 ROCE 1009.7232610321615 (tiny equity base) | data source issue
+HDFCLIFE | 2014-03 | EXTREME_RETURN | ROE 37.60373443983403 ROCE 856.8464730290456 (tiny equity base) | data source issue
+HDFCLIFE | 2015-03 | EXTREME_RETURN | ROE 30.932703659976386 ROCE 1034.9468713105077 (tiny equity base) | data source issue
+HDFCLIFE | 2016-03 | EXTREME_RETURN | ROE 26.32935868514341 ROCE 552.4331292297776 (tiny equity base) | data source issue
+HDFCLIFE | 2017-03 | EXTREME_RETURN | ROE 23.183481442760062 ROCE 774.5164662833246 (tiny equity base) | data source issue
+HDFCLIFE | 2018-03 | EXTREME_RETURN | ROE 23.52816153028693 ROCE 661.8916046758767 (tiny equity base) | data source issue
+HDFCLIFE | 2019-03 | EXTREME_RETURN | ROE 22.651542006380716 ROCE 666.3417227933356 (tiny equity base) | data source issue
+HDFCLIFE | 2020-03 | EXTREME_RETURN | ROE 19.05391508741002 ROCE 414.1618921698252 (tiny equity base) | data source issue
+HDFCLIFE | 2021-03 | EXTREME_RETURN | ROE 15.752314814814813 ROCE 760.2056277056276 (tiny equity base) | data source issue
+HDFCLIFE | 2022-03 | EXTREME_RETURN | ROE 8.498783143332906 ROCE 408.85654372764276 (tiny equity base) | data source issue
+HDFCLIFE | 2023-03 | EXTREME_RETURN | ROE 10.528746247979681 ROCE 502.4098113748835 (tiny equity base) | data source issue
+HDFCLIFE | 2024-03 | EXTREME_RETURN | ROE 10.732306013909723 ROCE 645.952868852459 (tiny equity base) | data source issue
+HEROMOTOCO | 2014-03 | EXTREME_RETURN | ROE 37.38218033078428 ROCE 348.9927205011004 (tiny equity base) | data source issue
+HEROMOTOCO | 2015-03 | EXTREME_RETURN | ROE 36.14678899082569 ROCE 353.58433734939763 (tiny equity base) | data source issue
+HEROMOTOCO | 2016-03 | EXTREME_RETURN | ROE 35.22752999773602 ROCE 260.2029560997132 (tiny equity base) | data source issue
+HEROMOTOCO | 2017-03 | EXTREME_RETURN | ROE 34.373788290034895 ROCE 222.39765528977972 (tiny equity base) | data source issue
+HEROMOTOCO | 2018-03 | EXTREME_RETURN | ROE 31.089208152355496 ROCE 217.61475409836066 (tiny equity base) | data source issue
+HEROMOTOCO | 2019-03 | EXTREME_RETURN | ROE 26.417682926829265 ROCE 210.85467540202504 (tiny equity base) | data source issue
+HINDUNILVR | 2013-03 | EXTREME_RETURN | ROE 133.99650959860384 ROCE 779.6885813148789 (tiny equity base) | data source issue
+HINDUNILVR | 2014-03 | EXTREME_RETURN | ROE 111.84619734238055 ROCE 674.8255651688529 (tiny equity base) | data source issue
+HINDUNILVR | 2015-03 | EXTREME_RETURN | ROE 108.66650111745717 ROCE 644.6683046683047 (tiny equity base) | data source issue
+HINDUNILVR | 2016-03 | EXTREME_RETURN | ROE 63.15228966986155 ROCE 384.0444444444445 (tiny equity base) | data source issue
+HINDUNILVR | 2017-03 | EXTREME_RETURN | ROE 66.57769869513642 ROCE 376.04329867540235 (tiny equity base) | data source issue
+HINDUNILVR | 2018-03 | EXTREME_RETURN | ROE 71.78958934212334 ROCE 378.0524653206977 (tiny equity base) | data source issue
+HINDUNILVR | 2019-03 | EXTREME_RETURN | ROE 77.03063429515699 ROCE 374.9058498619131 (tiny equity base) | data source issue
+HINDUNILVR | 2020-03 | EXTREME_RETURN | ROE 82.09989063069631 ROCE 351.4400291651476 (tiny equity base) | data source issue
+ICICIGI | 2013-03 | EXTREME_RETURN | ROE 18.877005347593585 ROCE 221.49732620320856 (tiny equity base) | data source issue
+ICICIPRULI | 2013-03 | EXTREME_RETURN | ROE 38.24791719262812 ROCE 485.710679121434 (tiny equity base) | data source issue
+ICICIPRULI | 2014-03 | EXTREME_RETURN | ROE 35.614875655943415 ROCE 463.99726214921293 (tiny equity base) | data source issue
+ICICIPRULI | 2015-03 | EXTREME_RETURN | ROE 31.14909781576448 ROCE 622.1842355175688 (tiny equity base) | data source issue
+ICICIPRULI | 2016-03 | EXTREME_RETURN | ROE 30.99755776817584 ROCE 299.24433249370276 (tiny equity base) | data source issue
+ICICIPRULI | 2017-03 | EXTREME_RETURN | ROE 26.256634405245084 ROCE 561.2238526381518 (tiny equity base) | data source issue
+ICICIPRULI | 2018-03 | EXTREME_RETURN | ROE 24.627319744447824 ROCE 563.0970489808336 (tiny equity base) | data source issue
+ICICIPRULI | 2019-03 | EXTREME_RETURN | ROE 16.57691747926066 ROCE 594.7460340561781 (tiny equity base) | data source issue
+ICICIPRULI | 2020-03 | EXTREME_RETURN | ROE 14.792735338971303 ROCE 295.0644669347013 (tiny equity base) | data source issue
+ICICIPRULI | 2021-03 | EXTREME_RETURN | ROE 10.495114721703809 ROCE 810.0882723833543 (tiny equity base) | data source issue
+ICICIPRULI | 2022-03 | EXTREME_RETURN | ROE 8.287835772002621 ROCE 633.9158138636802 (tiny equity base) | data source issue
+ICICIPRULI | 2023-03 | EXTREME_RETURN | ROE 8.057482656095145 ROCE 461.92205491585474 (tiny equity base) | data source issue
+ICICIPRULI | 2024-03 | EXTREME_RETURN | ROE 7.732848705134029 ROCE 753.9778779188856 (tiny equity base) | data source issue
+INDIGO | 2013-03 | EXTREME_RETURN | ROE 17886.363636363636 ROCE 53649.35064935065 (tiny equity base) | data source issue
+INDIGO | 2014-03 | EXTREME_RETURN | ROE 10772.727272727272 ROCE 56836.956521739135 (tiny equity base) | data source issue
+INDIGO | 2015-03 | EXTREME_RETURN | ROE 4939.39393939394 ROCE 38552.63157894737 (tiny equity base) | data source issue
+INDIGO | 2016-03 | EXTREME_RETURN | ROE 1534.775888717156 ROCE 9076.419213973799 (tiny equity base) | data source issue
+INDIGO | 2017-03 | EXTREME_RETURN | ROE 1692.8571428571427 ROCE 10603.333333333334 (tiny equity base) | data source issue
+INDIGO | 2018-03 | EXTREME_RETURN | ROE 2242.0 ROCE 12697.402597402597 (tiny equity base) | data source issue
+INDIGO | 2019-03 | EXTREME_RETURN | ROE 120.93023255813952 ROCE 12851.612903225809 (tiny equity base) | data source issue
+INDIGO | 2020-03 | EXTREME_RETURN | ROE -138.54748603351956 ROCE 10910.629921259842 (tiny equity base) | data source issue
+INDIGO | 2021-03 | EXTREME_RETURN | ROE -1094.148936170213 ROCE 1734.5549738219895 (tiny equity base) | data source issue
+INDIGO | 2022-03 | EXTREME_RETURN | ROE -48.769230769230774 ROCE 3067.2205438066467 (tiny equity base) | data source issue
+INDIGO | 2023-03 | EXTREME_RETURN | ROE -40.7979407979408 ROCE 5427.7566539923955 (tiny equity base) | data source issue
+INDIGO | 2024-03 | EXTREME_RETURN | ROE 892.568306010929 ROCE 4953.540772532189 (tiny equity base) | data source issue
+LICI | 2019-03 | EXTREME_RETURN | ROE 324.32098765432096 ROCE 2.0665331907287268 (tiny equity base) | data source issue
+LICI | 2020-03 | EXTREME_RETURN | ROE 270.45908183632736 ROCE -2.879535878246651 (tiny equity base) | data source issue
+LT | 2013-03 | EXTREME_RETURN | ROE 395.1456310679612 ROCE 620.2797202797202 (tiny equity base) | data source issue
+LT | 2014-03 | EXTREME_RETURN | ROE 303.41614906832297 ROCE 734.8837209302326 (tiny equity base) | data source issue
+LT | 2015-03 | EXTREME_RETURN | ROE 245.11352418558738 ROCE 582.0409982174688 (tiny equity base) | data source issue
+LT | 2016-03 | EXTREME_RETURN | ROE 216.09411764705882 ROCE 628.394495412844 (tiny equity base) | data source issue
+LT | 2017-03 | EXTREME_RETURN | ROE 206.29770992366412 ROCE 453.24427480916034 (tiny equity base) | data source issue
+LT | 2018-03 | EXTREME_RETURN | ROE 207.3575129533679 ROCE 463.419689119171 (tiny equity base) | data source issue
+LT | 2019-03 | EXTREME_RETURN | ROE 208.80850194154914 ROCE 428.0196198651134 (tiny equity base) | data source issue
+LT | 2020-03 | EXTREME_RETURN | ROE 201.59141376757955 ROCE 349.7625079164028 (tiny equity base) | data source issue
+LT | 2021-03 | EXTREME_RETURN | ROE 176.90306681270536 ROCE 253.7151320661565 (tiny equity base) | data source issue
+PNB | 2013-03 | EXTREME_RETURN | ROE 812.2977346278317 ROCE nan (tiny equity base) | data source issue
+PNB | 2014-03 | EXTREME_RETURN | ROE 393.3618843683083 ROCE nan (tiny equity base) | data source issue
+PNB | 2015-03 | EXTREME_RETURN | ROE 223.2425585813806 ROCE nan (tiny equity base) | data source issue
+ABB | 2024-03 | ROCE_VS_SOURCE | engine 36.54 vs source 46.00 | version difference (source is a snapshot, engine uses latest FY)
+ADANIENT | 2024-03 | ROE_VS_SOURCE | engine 8.53 vs source 13.64 | version difference (source is a snapshot, engine uses latest FY)
+ADANIGREEN | 2024-03 | ROCE_VS_SOURCE | engine 7.25 vs source 96.50 | version difference (source is a snapshot, engine uses latest FY)
+ADANIPOWER | 2024-03 | ROCE_VS_SOURCE | engine 18.39 vs source 32.20 | version difference (source is a snapshot, engine uses latest FY)
+ADANIPOWER | 2024-03 | ROE_VS_SOURCE | engine 48.28 vs source 57.10 | version difference (source is a snapshot, engine uses latest FY)
+ASIANPAINT | 2024-03 | ROCE_VS_SOURCE | engine 31.75 vs source 41.75 | version difference (source is a snapshot, engine uses latest FY)
+BAJAJ-AUTO | 2024-03 | ROCE_VS_SOURCE | engine 27.21 vs source 33.50 | version difference (source is a snapshot, engine uses latest FY)
+BAJAJFINSV | 2024-03 | ROCE_VS_SOURCE | engine 11.45 vs source 21.14 | formula discrepancy (bank/NBFC capital base differs)
+BAJAJFINSV | 2024-03 | ROE_VS_SOURCE | engine 25.85 vs source 11.72 | version difference (source is a snapshot, engine uses latest FY)
+BAJAJHLDNG | 2024-03 | ROCE_VS_SOURCE | engine 2.81 vs source 13.10 | formula discrepancy (bank/NBFC capital base differs)
+BAJFINANCE | 2024-03 | ROCE_VS_SOURCE | engine 4.17 vs source 11.90 | formula discrepancy (bank/NBFC capital base differs)
+BEL | 2024-03 | ROCE_VS_SOURCE | engine 3628.35 vs source 34.60 | data source issue (balance sheet scale inconsistent with P&L)
+BEL | 2024-03 | ROE_VS_SOURCE | engine 4744.05 vs source 26.30 | data source issue (balance sheet scale inconsistent with P&L)
+BOSCHLTD | 2024-03 | ROCE_VS_SOURCE | engine 13.76 vs source 20.60 | version difference (source is a snapshot, engine uses latest FY)
+BPCL | 2024-03 | ROE_VS_SOURCE | engine 35.51 vs source 41.90 | version difference (source is a snapshot, engine uses latest FY)
+CHOLAFIN | 2024-03 | ROCE_VS_SOURCE | engine 3.37 vs source 10.40 | formula discrepancy (bank/NBFC capital base differs)
+CIPLA | 2024-03 | ROCE_VS_SOURCE | engine 67.60 vs source 22.80 | version difference (source is a snapshot, engine uses latest FY)
+COALINDIA | 2024-03 | ROCE_VS_SOURCE | engine 98.17 vs source 63.60 | version difference (source is a snapshot, engine uses latest FY)
+COALINDIA | 2024-03 | ROE_VS_SOURCE | engine 45.17 vs source 52.00 | version difference (source is a snapshot, engine uses latest FY)
+DRREDDY | 2024-03 | ROCE_VS_SOURCE | engine 21.36 vs source 26.50 | version difference (source is a snapshot, engine uses latest FY)
+EICHERMOT | 2024-03 | ROCE_VS_SOURCE | engine 20.21 vs source 31.10 | version difference (source is a snapshot, engine uses latest FY)
+GODREJCP | 2024-03 | ROCE_VS_SOURCE | engine 17.17 vs source 26.49 | version difference (source is a snapshot, engine uses latest FY)
+GODREJCP | 2024-03 | ROE_VS_SOURCE | engine -4.45 vs source 6.77 | version difference (source is a snapshot, engine uses latest FY)
+HAL | 2024-03 | ROCE_VS_SOURCE | engine 2590.99 vs source 38.90 | data source issue (balance sheet scale inconsistent with P&L)
+HAL | 2024-03 | ROE_VS_SOURCE | engine 3816.58 vs source 28.90 | data source issue (balance sheet scale inconsistent with P&L)
+HDFCLIFE | 2024-03 | ROCE_VS_SOURCE | engine 645.95 vs source 6.61 | data source issue (balance sheet scale inconsistent with P&L)
+HEROMOTOCO | 2024-03 | ROCE_VS_SOURCE | engine 173.71 vs source 29.10 | version difference (source is a snapshot, engine uses latest FY)
+HINDALCO | 2024-03 | ROCE_VS_SOURCE | engine 113.58 vs source 11.30 | version difference (source is a snapshot, engine uses latest FY)
+HINDUNILVR | 2024-03 | ROCE_VS_SOURCE | engine 87.32 vs source 27.20 | version difference (source is a snapshot, engine uses latest FY)
+ICICIGI | 2024-03 | ROCE_VS_SOURCE | engine 145.23 vs source 22.50 | formula discrepancy (bank/NBFC capital base differs)
+ICICIPRULI | 2024-03 | ROCE_VS_SOURCE | engine 753.98 vs source 8.75 | data source issue (balance sheet scale inconsistent with P&L)
+INDIGO | 2024-03 | ROCE_VS_SOURCE | engine 4953.54 vs source 24.50 | data source issue (balance sheet scale inconsistent with P&L)
+INFY | 2024-03 | ROCE_VS_SOURCE | engine 32.91 vs source 40.00 | version difference (source is a snapshot, engine uses latest FY)
+IRCTC | 2024-03 | ROCE_VS_SOURCE | engine 42.83 vs source 53.80 | version difference (source is a snapshot, engine uses latest FY)
+IRCTC | 2024-03 | ROE_VS_SOURCE | engine 34.40 vs source 40.40 | version difference (source is a snapshot, engine uses latest FY)
+LICI | 2024-03 | ROCE_VS_SOURCE | engine 39.05 vs source 63.79 | formula discrepancy (bank/NBFC capital base differs)
+LICI | 2024-03 | ROE_VS_SOURCE | engine 49.45 vs source 63.61 | version difference (source is a snapshot, engine uses latest FY)
+LT | 2024-03 | ROCE_VS_SOURCE | engine 118.53 vs source 17.18 | version difference (source is a snapshot, engine uses latest FY)
+LT | 2024-03 | ROE_VS_SOURCE | engine 77.67 vs source 10.49 | version difference (source is a snapshot, engine uses latest FY)
+LTIM | 2024-03 | ROCE_VS_SOURCE | engine 25.21 vs source 34.10 | version difference (source is a snapshot, engine uses latest FY)
+M&M | 2024-03 | ROCE_VS_SOURCE | engine 11.54 vs source 26.98 | version difference (source is a snapshot, engine uses latest FY)
+MARUTI | 2024-03 | ROCE_VS_SOURCE | engine 15.59 vs source 23.67 | version difference (source is a snapshot, engine uses latest FY)
+NESTLEIND | 2024-03 | ROCE_VS_SOURCE | engine 143.15 vs source 185.43 | version difference (source is a snapshot, engine uses latest FY)
+NESTLEIND | 2024-03 | ROE_VS_SOURCE | engine 117.75 vs source 135.61 | version difference (source is a snapshot, engine uses latest FY)
+PFC | 2024-03 | ROCE_VS_SOURCE | engine 3.48 vs source 9.96 | formula discrepancy (bank/NBFC capital base differs)
+PFC | 2024-03 | ROE_VS_SOURCE | engine 26.16 vs source 19.49 | version difference (source is a snapshot, engine uses latest FY)
+PNB | 2024-03 | ROE_VS_SOURCE | engine 61.32 vs source 8.70 | version difference (source is a snapshot, engine uses latest FY)
+SBILIFE | 2024-03 | ROCE_VS_SOURCE | engine 1.14 vs source 13.20 | formula discrepancy (bank/NBFC capital base differs)
+SHRIRAMFIN | 2024-03 | ROCE_VS_SOURCE | engine 4.06 vs source 11.30 | formula discrepancy (bank/NBFC capital base differs)
+SIEMENS | 2024-09 | ROCE_VS_SOURCE | engine 17.74 vs source 25.60 | version difference (source is a snapshot, engine uses latest FY)
+TATAMOTORS | 2024-03 | ROE_VS_SOURCE | engine 37.46 vs source 49.40 | version difference (source is a snapshot, engine uses latest FY)
+TATASTEEL | 2024-03 | ROE_VS_SOURCE | engine -5.33 vs source 6.55 | version difference (source is a snapshot, engine uses latest FY)
+TCS | 2024-03 | ROE_VS_SOURCE | engine 50.94 vs source 0.52 | data source issue (source value implausibly low)
+TRENT | 2024-03 | ROE_VS_SOURCE | engine 36.31 vs source 27.20 | version difference (source is a snapshot, engine uses latest FY)

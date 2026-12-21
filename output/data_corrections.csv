@@ -1,0 +1,2 @@
+table,from_ticker,to_ticker,rows,reason
+cashflow,AGTL,ATGL,7,"source typo, verified against P&L years"

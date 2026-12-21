@@ -1,0 +1,18 @@
+# Analyst-editable thresholds. op: gt, gte, lt, lte, eq. Metrics are columns of the feature table.
+presets:
+  Quality Compounder:
+    filters: [{metric: roe, op: gt, value: 15}, {metric: de, op: lt, value: 1.0}, {metric: fcf, op: gt, value: 0}, {metric: rev_cagr_5y, op: gt, value: 10}]
+  Value Pick:
+    adjusted: true   # spec P/E<20, P/B<3 returns only 2 companies on SIMULATED valuation data (needs 5-50)
+    spec_filters: [{metric: pe, op: lt, value: 20}, {metric: pb, op: lt, value: 3.0}, {metric: de, op: lt, value: 2.0}, {metric: div_yield, op: gt, value: 1}]
+    filters: [{metric: pe, op: lt, value: 30}, {metric: pb, op: lt, value: 5.0}, {metric: de, op: lt, value: 2.0}, {metric: div_yield, op: gt, value: 1}]
+  Growth Accelerator:
+    filters: [{metric: pat_cagr_5y, op: gt, value: 20}, {metric: rev_cagr_5y, op: gt, value: 15}, {metric: de, op: lt, value: 2.0}]
+  Dividend Champion:
+    filters: [{metric: div_yield, op: gt, value: 2}, {metric: payout, op: lt, value: 80}, {metric: fcf, op: gt, value: 0}]
+  Debt-Free Blue Chip:
+    adjusted: true   # spec D/E = 0 returns only 1 company (needs 5-50); relaxed to 'effectively debt-free'
+    spec_filters: [{metric: de, op: eq, value: 0}, {metric: roe, op: gt, value: 12}, {metric: sales, op: gt, value: 5000}]
+    filters: [{metric: de, op: lte, value: 0.05, carve_out: false}, {metric: roe, op: gt, value: 12}, {metric: sales, op: gt, value: 5000}]
+  Turnaround Watch:
+    filters: [{metric: rev_cagr_3y, op: gt, value: 10}, {metric: fcf, op: gt, value: 0}, {metric: de_declining, op: eq, value: 1}]
