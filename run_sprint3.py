@@ -20,7 +20,7 @@ KPI = [("roe", "ROE %"), ("roce", "ROCE %"), ("npm", "NPM %"), ("opm", "OPM %"),
 assert len(KPI) == 20
 
 # ---------- SQLite ----------
-con = sqlite3.connect("db/nifty100.db")
+con = sqlite3.connect("data/nifty100.db")
 cols = ["company_id", "latest_year", "broad_sector", "sub_sector"] + [k for k, _ in KPI] + ["icr_label", "composite_score", "composite_sector_rel"]
 d[cols].to_sql("financial_ratios_latest", con, if_exists="replace", index=False)
 pp = peer_percentiles(d, peers); pp.to_sql("peer_percentiles", con, if_exists="replace", index=False)

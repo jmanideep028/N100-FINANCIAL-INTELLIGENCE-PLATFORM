@@ -1443,8 +1443,3 @@ DQ-13,WARNING,documents,TRENT,2010,Annual_Report,missing or malformed URL,Log; k
 DQ-13,WARNING,documents,TRENT,2009,Annual_Report,missing or malformed URL,Log; keep row
 DQ-13,WARNING,documents,TVSMOTOR,2010,Annual_Report,missing or malformed URL,Log; keep row
 DQ-13,WARNING,documents,TVSMOTOR,2009,Annual_Report,missing or malformed URL,Log; keep row
-DQ-13,WARNING,documents,INFY,2021,Annual_Report,URL did not return HTTP 200,Log; keep row
-DQ-13,WARNING,documents,LICI,2021,Annual_Report,URL did not return HTTP 200,Log; keep row
-DQ-13,WARNING,documents,LICI,2020,Annual_Report,URL did not return HTTP 200,Log; keep row
-DQ-13,WARNING,documents,LICI,2019,Annual_Report,URL did not return HTTP 200,Log; keep row
-DQ-13,WARNING,documents,PFC,2012,Annual_Report,URL did not return HTTP 200,Log; keep row
