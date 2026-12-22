@@ -83,7 +83,7 @@ names = dict(zip(get_companies()["id"], get_companies()["company_name"]))
 table = result.assign(name=result["company_id"].map(names))
 score = [c for c in table.columns if c.startswith("composite")]
 table = table[["company_id", "name", "broad_sector", *score, *SLIDERS]]
-table = table.rename(columns={c: SLIDERS[c][0] for c in SLIDERS})
+table = table.rename(columns={c: SLIDERS[c][0].replace(" min", "").replace(" max", "") for c in SLIDERS})
 
 st.subheader(f"{len(table)} companies match your filters")
 st.dataframe(table, hide_index=True)
