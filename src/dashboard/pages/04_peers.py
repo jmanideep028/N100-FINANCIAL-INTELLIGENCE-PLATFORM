@@ -34,4 +34,4 @@ table = data.pivot_table(index="company_id", columns="metric",
                          values="value", dropna=False).reindex(columns=order)
 st.dataframe(table.style.apply(
     lambda r: ["background-color: #7a5c00" if r.name in BENCHMARKS else ""] * len(r),
-    axis=1).format("{:.2f}", na_rep="N/A"))
+    axis=1).format("{:.2f}", na_rep="N/A"), placeholder="N/A")

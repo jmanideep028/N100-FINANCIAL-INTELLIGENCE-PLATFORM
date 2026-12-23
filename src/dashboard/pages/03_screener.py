@@ -86,5 +86,5 @@ table = table[["company_id", "name", "broad_sector", *score, *SLIDERS]]
 table = table.rename(columns={c: SLIDERS[c][0].replace(" min", "").replace(" max", "") for c in SLIDERS})
 
 st.subheader(f"{len(table)} companies match your filters")
-st.dataframe(table, hide_index=True)
+st.dataframe(table, hide_index=True, placeholder="N/A")
 st.download_button("Download CSV", table.to_csv(index=False), "screener.csv", "text/csv")

@@ -7,3 +7,4 @@ Action: confirm with team lead and get LT figures from its annual report.
 SBIN: no balance sheet rows for 2022-03 to 2024-03, so ROE, ROCE and D/E are blank.
 PNB: equity and reserves look too low (ROE 61%). Verify against the annual report.
 ATGL: no FCF yield in valuation_summary.xlsx.
+Sectors: 10 found, spec says 11. ABB is named Abbott India Ltd. SBIN balance sheet missing in raw file.
