@@ -1,0 +1,507 @@
+company_id,type,rule_id,text,confidence_pct
+ABB,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,89
+ABB,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,67
+ABB,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+ABB,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,78
+ABB,pro,P10,Return on equity improving for 3 consecutive years shows strengthening business quality,85
+ABB,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,88
+ABB,pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,72
+ABB,con,FALLBACK_CON,Weakest relative measure: 5-year revenue growth of 9.7% (percentile 35 of 100 in this universe),61
+ADANIENSOL,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,70
+ADANIENSOL,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,76
+ADANIENSOL,con,C01,Debt-to-equity ratio of 2.93 is elevated for a non-financial company and warrants monitoring,74
+ADANIENSOL,con,C10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,71
+ADANIENSOL,con,C11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,95
+ADANIENT,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,73
+ADANIENT,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95
+ADANIENT,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95
+ADANIENT,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,95
+ADANIENT,con,C10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,71
+ADANIENT,con,C11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,84
+ADANIGREEN,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,95
+ADANIGREEN,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,95
+ADANIGREEN,con,C01,Debt-to-equity ratio of 6.60 is elevated for a non-financial company and warrants monitoring,95
+ADANIGREEN,con,C10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,73
+ADANIGREEN,con,C11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,95
+ADANIPORTS,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,74
+ADANIPORTS,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,95
+ADANIPORTS,pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,67
+ADANIPORTS,con,FALLBACK_CON,Weakest relative measure: return on equity of 15.4% (percentile 44 of 100 in this universe),61
+ADANIPOWER,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,65
+ADANIPOWER,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,95
+ADANIPOWER,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,67
+ADANIPOWER,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,78
+ADANIPOWER,pro,P10,Return on equity improving for 3 consecutive years shows strengthening business quality,75
+ADANIPOWER,pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,70
+ADANIPOWER,con,FALLBACK_CON,Weakest relative measure: operating margin of 36.2% (percentile 69 of 100 in this universe),61
+AMBUJACEM,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,92
+AMBUJACEM,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,79
+AMBUJACEM,con,C12,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,67
+APOLLOHOSP,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,77
+APOLLOHOSP,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,89
+APOLLOHOSP,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,83
+APOLLOHOSP,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,94
+APOLLOHOSP,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,95
+APOLLOHOSP,con,FALLBACK_CON,Weakest relative measure: net profit margin of 4.9% (percentile 14 of 100 in this universe),61
+ASIANPAINT,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,95
+ASIANPAINT,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,95
+ASIANPAINT,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,65
+ASIANPAINT,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+ASIANPAINT,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,71
+ASIANPAINT,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,76
+ASIANPAINT,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,79
+ASIANPAINT,con,C08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,65
+ATGL,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,77
+ATGL,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,70
+ATGL,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,65
+ATGL,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,84
+ATGL,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,70
+ATGL,con,FALLBACK_CON,Weakest relative measure: operating margin of 24.7% (percentile 47 of 100 in this universe),61
+AXISBANK,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,76
+AXISBANK,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,94
+AXISBANK,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95
+AXISBANK,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,95
+AXISBANK,con,FALLBACK_CON,Weakest relative measure: return on equity of 15.8% (percentile 49 of 100 in this universe),61
+BAJAJ-AUTO,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,65
+BAJAJ-AUTO,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,77
+BAJAJ-AUTO,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+BAJAJ-AUTO,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,88
+BAJAJ-AUTO,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,67
+BAJAJ-AUTO,con,FALLBACK_CON,Weakest relative measure: 5-year revenue growth of 8.1% (percentile 23 of 100 in this universe),61
+BAJAJFINSV,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,71
+BAJAJFINSV,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,76
+BAJAJFINSV,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,79
+BAJAJFINSV,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,70
+BAJAJFINSV,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,76
+BAJAJFINSV,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,70
+BAJAJFINSV,con,C02,Free cash flow negative for 3 consecutive years raises concern about cash generation quality,65
+BAJAJHLDNG,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,95
+BAJAJHLDNG,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,95
+BAJAJHLDNG,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+BAJAJHLDNG,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,85
+BAJAJHLDNG,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,72
+BAJAJHLDNG,pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,74
+BAJAJHLDNG,con,FALLBACK_CON,Weakest relative measure: return on equity of 13.6% (percentile 37 of 100 in this universe),61
+BAJFINANCE,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,83
+BAJFINANCE,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,70
+BAJFINANCE,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,78
+BAJFINANCE,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+BAJFINANCE,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,90
+BAJFINANCE,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,74
+BAJFINANCE,con,C02,Free cash flow negative for 3 consecutive years raises concern about cash generation quality,95
+BAJFINANCE,con,C03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,65
+BANKBARODA,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,69
+BANKBARODA,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,79
+BANKBARODA,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95
+BANKBARODA,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95
+BANKBARODA,pro,P10,Return on equity improving for 3 consecutive years shows strengthening business quality,75
+BANKBARODA,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,95
+BANKBARODA,con,C03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,75
+BEL,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,95
+BEL,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+BEL,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,75
+BEL,con,FALLBACK_CON,Weakest relative measure: 5-year revenue growth of 10.8% (percentile 42 of 100 in this universe),61
+BHARTIARTL,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,95
+BHARTIARTL,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,92
+BHARTIARTL,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95
+BHARTIARTL,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,95
+BHARTIARTL,con,C01,Debt-to-equity ratio of 2.61 is elevated for a non-financial company and warrants monitoring,71
+BHEL,pro,FALLBACK_PRO,Strongest relative measure: return on equity of 1.2% (percentile 4 of 100 in this universe),61
+BHEL,con,C10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,90
+BHEL,con,C11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,95
+BHEL,con,C12,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,94
+BOSCHLTD,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,95
+BOSCHLTD,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+BOSCHLTD,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,95
+BOSCHLTD,pro,P10,Return on equity improving for 3 consecutive years shows strengthening business quality,65
+BOSCHLTD,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,70
+BOSCHLTD,pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,72
+BOSCHLTD,con,FALLBACK_CON,Weakest relative measure: 5-year revenue growth of 6.7% (percentile 13 of 100 in this universe),61
+BPCL,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,73
+BPCL,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,67
+BPCL,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,91
+BPCL,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,95
+BPCL,pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,71
+BPCL,con,FALLBACK_CON,Weakest relative measure: operating margin of 9.8% (percentile 11 of 100 in this universe),61
+BRITANNIA,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,95
+BRITANNIA,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,80
+BRITANNIA,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,73
+BRITANNIA,con,FALLBACK_CON,Weakest relative measure: 5-year revenue growth of 8.7% (percentile 27 of 100 in this universe),61
+CANBK,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,71
+CANBK,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,85
+CANBK,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95
+CANBK,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,92
+CANBK,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95
+CANBK,pro,P10,Return on equity improving for 3 consecutive years shows strengthening business quality,75
+CANBK,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,95
+CANBK,con,C03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,65
+CHOLAFIN,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,78
+CHOLAFIN,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,68
+CHOLAFIN,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,70
+CHOLAFIN,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,81
+CHOLAFIN,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,79
+CHOLAFIN,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,67
+CHOLAFIN,con,C02,Free cash flow negative for 3 consecutive years raises concern about cash generation quality,95
+CHOLAFIN,con,C03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,65
+CIPLA,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,83
+CIPLA,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,95
+CIPLA,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,69
+CIPLA,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+CIPLA,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,78
+CIPLA,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,91
+CIPLA,pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,74
+CIPLA,con,FALLBACK_CON,Weakest relative measure: 5-year revenue growth of 9.5% (percentile 32 of 100 in this universe),61
+COALINDIA,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,95
+COALINDIA,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,95
+COALINDIA,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,95
+COALINDIA,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,66
+COALINDIA,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,95
+COALINDIA,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,68
+COALINDIA,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,83
+COALINDIA,con,C03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,65
+DABUR,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,95
+DABUR,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,84
+DABUR,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,86
+DABUR,con,C08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,65
+DIVISLAB,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,68
+DIVISLAB,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+DIVISLAB,pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,72
+DIVISLAB,con,FALLBACK_CON,Weakest relative measure: 5-year profit growth of 3.4% (percentile 8 of 100 in this universe),61
+DLF,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,71
+DLF,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,74
+DLF,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,73
+DLF,pro,P10,Return on equity improving for 3 consecutive years shows strengthening business quality,75
+DLF,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,95
+DLF,con,C10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,81
+DLF,con,C12,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,95
+DMART,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,75
+DMART,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,69
+DMART,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+DMART,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,80
+DMART,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,69
+DMART,pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,67
+DMART,con,FALLBACK_CON,Weakest relative measure: operating margin of 8.1% (percentile 5 of 100 in this universe),61
+DRREDDY,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,95
+DRREDDY,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,68
+DRREDDY,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,70
+DRREDDY,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+DRREDDY,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,82
+DRREDDY,pro,P10,Return on equity improving for 3 consecutive years shows strengthening business quality,65
+DRREDDY,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,86
+DRREDDY,con,FALLBACK_CON,Weakest relative measure: 5-year revenue growth of 12.6% (percentile 53 of 100 in this universe),61
+EICHERMOT,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,77
+EICHERMOT,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,66
+EICHERMOT,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+EICHERMOT,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,95
+EICHERMOT,pro,P10,Return on equity improving for 3 consecutive years shows strengthening business quality,65
+EICHERMOT,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,68
+EICHERMOT,con,FALLBACK_CON,Weakest relative measure: 5-year profit growth of 12.7% (percentile 37 of 100 in this universe),61
+GAIL,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+GAIL,con,FALLBACK_CON,Weakest relative measure: operating margin of 10.7% (percentile 14 of 100 in this universe),61
+GODREJCP,pro,FALLBACK_PRO,Strongest relative measure: operating margin of 21.0% (percentile 40 of 100 in this universe),61
+GODREJCP,con,C04,Company reported a net loss in the most recent financial year,95
+GRASIM,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,78
+GRASIM,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,90
+GRASIM,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,95
+GRASIM,con,C10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,65
+HAL,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,95
+HAL,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,73
+HAL,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,74
+HAL,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+HAL,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,76
+HAL,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,88
+HAL,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,95
+HAL,con,C08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,75
+HAVELLS,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,88
+HAVELLS,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,74
+HAVELLS,con,FALLBACK_CON,Weakest relative measure: operating margin of 10.1% (percentile 12 of 100 in this universe),61
+HCLTECH,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,65
+HCLTECH,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,95
+HCLTECH,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+HCLTECH,pro,P10,Return on equity improving for 3 consecutive years shows strengthening business quality,65
+HCLTECH,con,C03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,65
+HDFCBANK,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,78
+HDFCBANK,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,95
+HDFCBANK,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,70
+HDFCBANK,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,95
+HDFCBANK,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,65
+HDFCBANK,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,68
+HDFCBANK,con,FALLBACK_CON,Weakest relative measure: return on equity of 14.3% (percentile 41 of 100 in this universe),61
+HDFCLIFE,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,77
+HDFCLIFE,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,95
+HDFCLIFE,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+HDFCLIFE,con,FALLBACK_CON,Weakest relative measure: net profit margin of 1.6% (percentile 7 of 100 in this universe),61
+HEROMOTOCO,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,95
+HEROMOTOCO,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,95
+HEROMOTOCO,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+HEROMOTOCO,con,C12,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,73
+HINDALCO,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,95
+HINDALCO,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+HINDALCO,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,69
+HINDALCO,pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,66
+HINDALCO,con,FALLBACK_CON,Weakest relative measure: net profit margin of 4.7% (percentile 12 of 100 in this universe),61
+HINDUNILVR,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,95
+HINDUNILVR,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,95
+HINDUNILVR,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+HINDUNILVR,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,95
+HINDUNILVR,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,68
+HINDUNILVR,con,C08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,65
+ICICIBANK,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,69
+ICICIBANK,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,95
+ICICIBANK,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95
+ICICIBANK,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,86
+ICICIBANK,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95
+ICICIBANK,pro,P10,Return on equity improving for 3 consecutive years shows strengthening business quality,85
+ICICIBANK,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,95
+ICICIBANK,con,C03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,65
+ICICIGI,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,77
+ICICIGI,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,95
+ICICIGI,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+ICICIGI,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,86
+ICICIGI,con,FALLBACK_CON,Weakest relative measure: net profit margin of 9.4% (percentile 35 of 100 in this universe),61
+ICICIPRULI,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,68
+ICICIPRULI,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,95
+ICICIPRULI,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+ICICIPRULI,con,FALLBACK_CON,Weakest relative measure: net profit margin of 0.9% (percentile 3 of 100 in this universe),61
+INDIGO,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,71
+INDIGO,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,73
+INDIGO,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,95
+INDIGO,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95
+INDIGO,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,83
+INDIGO,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,95
+INDIGO,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95
+INDIGO,pro,P10,Return on equity improving for 3 consecutive years shows strengthening business quality,65
+INDIGO,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,95
+INDIGO,con,C03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,65
+INDUSINDBK,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,65
+INDUSINDBK,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,81
+INDUSINDBK,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,68
+INDUSINDBK,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,66
+INDUSINDBK,pro,P10,Return on equity improving for 3 consecutive years shows strengthening business quality,65
+INDUSINDBK,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,78
+INDUSINDBK,con,C03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,65
+INFY,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,95
+INFY,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,77
+INFY,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+INFY,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,95
+INFY,con,C03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,65
+IOC,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,65
+IOC,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,65
+IOC,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,75
+IOC,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,89
+IOC,pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,68
+IOC,con,FALLBACK_CON,Weakest relative measure: operating margin of 9.7% (percentile 10 of 100 in this universe),61
+IRCTC,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,65
+IRCTC,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,70
+IRCTC,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,76
+IRCTC,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,78
+IRCTC,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+IRCTC,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,91
+IRCTC,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,87
+IRCTC,pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,73
+IRCTC,con,FALLBACK_CON,Weakest relative measure: operating margin of 34.3% (percentile 66 of 100 in this universe),61
+IRFC,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,73
+IRFC,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,95
+IRFC,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,69
+IRFC,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,77
+IRFC,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,75
+IRFC,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,73
+IRFC,con,FALLBACK_CON,Weakest relative measure: return on equity of 13.0% (percentile 31 of 100 in this universe),61
+ITC,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,95
+ITC,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,95
+ITC,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,79
+ITC,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+ITC,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,95
+ITC,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,69
+ITC,pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,65
+ITC,con,FALLBACK_CON,Weakest relative measure: 5-year revenue growth of 8.0% (percentile 21 of 100 in this universe),61
+JINDALSTEL,pro,FALLBACK_PRO,Strongest relative measure: net profit margin of 11.8% (percentile 39 of 100 in this universe),61
+JINDALSTEL,con,C12,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,75
+JIOFIN,pro,P03,Debt-free balance sheet provides financial flexibility and eliminates interest burden,95
+JIOFIN,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,95
+JIOFIN,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+JIOFIN,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,81
+JIOFIN,pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,95
+JIOFIN,con,FALLBACK_CON,Weakest relative measure: return on equity of 1.2% (percentile 3 of 100 in this universe),61
+JSWENERGY,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,91
+JSWENERGY,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,65
+JSWENERGY,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,75
+JSWENERGY,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,95
+JSWENERGY,con,C10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,73
+JSWENERGY,con,C11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,80
+JSWENERGY,con,C12,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,65
+JSWSTEEL,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,66
+JSWSTEEL,con,FALLBACK_CON,Weakest relative measure: 5-year profit growth of 3.6% (percentile 10 of 100 in this universe),61
+KOTAKBANK,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,95
+KOTAKBANK,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,65
+KOTAKBANK,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,73
+KOTAKBANK,pro,P10,Return on equity improving for 3 consecutive years shows strengthening business quality,65
+KOTAKBANK,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,78
+KOTAKBANK,con,FALLBACK_CON,Weakest relative measure: return on equity of 14.0% (percentile 38 of 100 in this universe),61
+LICI,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,83
+LICI,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,71
+LICI,pro,P03,Debt-free balance sheet provides financial flexibility and eliminates interest burden,95
+LICI,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95
+LICI,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+LICI,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,91
+LICI,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,95
+LICI,con,FALLBACK_CON,Weakest relative measure: operating margin of 3.9% (percentile 4 of 100 in this universe),61
+LODHA,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,66
+LODHA,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,68
+LODHA,pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,69
+LODHA,con,C10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,65
+LODHA,con,C12,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,88
+LT,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,95
+LT,con,C03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,65
+LTIM,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,95
+LTIM,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,95
+LTIM,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,95
+LTIM,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,72
+LTIM,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+LTIM,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,95
+LTIM,con,C03,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,65
+M&M,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,67
+M&M,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,83
+M&M,con,FALLBACK_CON,Weakest relative measure: 5-year revenue growth of 5.8% (percentile 11 of 100 in this universe),61
+MARUTI,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,95
+MARUTI,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+MARUTI,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,67
+MARUTI,pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,92
+MARUTI,con,FALLBACK_CON,Weakest relative measure: operating margin of 13.1% (percentile 19 of 100 in this universe),61
+MOTHERSON,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,77
+MOTHERSON,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,67
+MOTHERSON,con,FALLBACK_CON,Weakest relative measure: net profit margin of 3.1% (percentile 8 of 100 in this universe),61
+NAUKRI,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,69
+NAUKRI,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,68
+NAUKRI,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,93
+NAUKRI,con,C10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,89
+NESTLEIND,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,95
+NESTLEIND,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,95
+NESTLEIND,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+NESTLEIND,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,92
+NESTLEIND,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,65
+NESTLEIND,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,65
+NESTLEIND,con,FALLBACK_CON,Weakest relative measure: 5-year profit growth of 14.9% (percentile 44 of 100 in this universe),61
+NHPC,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,95
+NHPC,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,94
+NHPC,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,66
+NHPC,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,76
+NHPC,con,C08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,65
+NHPC,con,C10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,79
+NHPC,con,C11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,95
+NHPC,con,C12,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,75
+NTPC,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,69
+NTPC,con,C10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,68
+NTPC,con,C11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,77
+ONGC,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,71
+ONGC,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,67
+ONGC,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,72
+ONGC,con,FALLBACK_CON,Weakest relative measure: 5-year revenue growth of 7.0% (percentile 15 of 100 in this universe),61
+PFC,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,71
+PFC,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,79
+PFC,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,74
+PFC,con,FALLBACK_CON,Weakest relative measure: 5-year revenue growth of 11.1% (percentile 45 of 100 in this universe),61
+PIDILITIND,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+PIDILITIND,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,68
+PIDILITIND,pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,65
+PIDILITIND,con,FALLBACK_CON,Weakest relative measure: 5-year profit growth of 13.5% (percentile 42 of 100 in this universe),61
+PNB,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,71
+PNB,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,66
+PNB,con,FALLBACK_CON,Weakest relative measure: net profit margin of 8.4% (percentile 30 of 100 in this universe),61
+POWERGRID,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,71
+POWERGRID,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,95
+POWERGRID,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,81
+POWERGRID,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,72
+POWERGRID,con,FALLBACK_CON,Weakest relative measure: 5-year revenue growth of 5.5% (percentile 10 of 100 in this universe),61
+RECLTD,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,95
+RECLTD,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,74
+RECLTD,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,77
+RECLTD,con,C02,Free cash flow negative for 3 consecutive years raises concern about cash generation quality,95
+RELIANCE,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,95
+RELIANCE,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,75
+RELIANCE,con,C10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,68
+SBILIFE,pro,P03,Debt-free balance sheet provides financial flexibility and eliminates interest burden,95
+SBILIFE,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,83
+SBILIFE,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+SBILIFE,con,FALLBACK_CON,Weakest relative measure: operating margin of 0.2% (percentile 2 of 100 in this universe),61
+SBIN,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95
+SBIN,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95
+SBIN,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,95
+SBIN,con,FALLBACK_CON,Weakest relative measure: operating margin of -13.7% (percentile 1 of 100 in this universe),61
+SHREECEM,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,79
+SHREECEM,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,83
+SHREECEM,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,66
+SHREECEM,pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,76
+SHREECEM,con,FALLBACK_CON,Weakest relative measure: return on equity of 8.4% (percentile 11 of 100 in this universe),61
+SHRIRAMFIN,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,72
+SHRIRAMFIN,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,69
+SHRIRAMFIN,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,70
+SHRIRAMFIN,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,74
+SHRIRAMFIN,con,C02,Free cash flow negative for 3 consecutive years raises concern about cash generation quality,95
+SIEMENS,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+SIEMENS,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,90
+SIEMENS,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,74
+SIEMENS,pro,P10,Return on equity improving for 3 consecutive years shows strengthening business quality,75
+SIEMENS,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82
+SIEMENS,con,FALLBACK_CON,Weakest relative measure: operating margin of 14.0% (percentile 22 of 100 in this universe),61
+SUNPHARMA,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,67
+SUNPHARMA,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,71
+SUNPHARMA,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+SUNPHARMA,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,93
+SUNPHARMA,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,93
+SUNPHARMA,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,92
+SUNPHARMA,pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,80
+SUNPHARMA,con,FALLBACK_CON,Weakest relative measure: return on equity of 15.1% (percentile 42 of 100 in this universe),61
+TATACONSUM,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,95
+TATACONSUM,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,66
+TATACONSUM,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,67
+TATACONSUM,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,87
+TATACONSUM,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,76
+TATACONSUM,con,C10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,65
+TATAMOTORS,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,89
+TATAMOTORS,pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,71
+TATAMOTORS,con,FALLBACK_CON,Weakest relative measure: 5-year revenue growth of 7.7% (percentile 18 of 100 in this universe),61
+TATAPOWER,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,66
+TATAPOWER,con,C10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,70
+TATAPOWER,con,C11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,69
+TATASTEEL,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,65
+TATASTEEL,con,C04,Company reported a net loss in the most recent financial year,95
+TATASTEEL,con,C05,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,65
+TATASTEEL,con,C10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,74
+TATASTEEL,con,C11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,71
+TCS,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,95
+TCS,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,95
+TCS,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,67
+TCS,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95
+TCS,pro,P10,Return on equity improving for 3 consecutive years shows strengthening business quality,65
+TCS,con,FALLBACK_CON,Weakest relative measure: 5-year profit growth of 7.9% (percentile 17 of 100 in this universe),61
+TECHM,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,95
+TECHM,pro,P07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,70
+TECHM,con,C07,"Dividend payout ratio above 100% means the company is paying dividends from reserves, which is unsustainable",80
+TECHM,con,C10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,67
+TITAN,pro,P01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,65
+TITAN,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,76
+TITAN,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,65
+TITAN,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,81
+TITAN,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,74
+TITAN,pro,P10,Return on equity improving for 3 consecutive years shows strengthening business quality,65
+TITAN,con,C08,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,95
+TORNTPHARM,pro,P02,Strong free cash flow generation over 5 years signals healthy business fundamentals,71
+TORNTPHARM,pro,P05,Operating profit margin above 25% indicates strong pricing power and cost discipline,72
+TORNTPHARM,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,80
+TORNTPHARM,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95
+TORNTPHARM,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,95
+TORNTPHARM,con,FALLBACK_CON,Weakest relative measure: 5-year revenue growth of 6.9% (percentile 14 of 100 in this universe),61
+TRENT,pro,P04,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,95
+TRENT,pro,P06,Net profit compounding at above 20% over 5 years creates significant shareholder value,95
+TRENT,pro,P08,Consistent dividend yield above 2% backed by positive free cash flow,86
+TRENT,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95
+TRENT,pro,P10,Return on equity improving for 3 consecutive years shows strengthening business quality,65
+TRENT,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,95
+TRENT,con,FALLBACK_CON,Weakest relative measure: operating margin of 15.9% (percentile 25 of 100 in this universe),61
+TVSMOTOR,pro,P09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,73
+TVSMOTOR,pro,P10,Return on equity improving for 3 consecutive years shows strengthening business quality,65
+TVSMOTOR,pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,75
+TVSMOTOR,con,C01,Debt-to-equity ratio of 3.83 is elevated for a non-financial company and warrants monitoring,83
+TVSMOTOR,con,C02,Free cash flow negative for 3 consecutive years raises concern about cash generation quality,65
+TVSMOTOR,con,C11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,80
