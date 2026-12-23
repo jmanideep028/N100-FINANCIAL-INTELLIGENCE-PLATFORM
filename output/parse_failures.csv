@@ -1,106 +1,13 @@
-table,excel_row,company_id,column,raw_value,reason
-profitandloss,15,ABB,year,TTM,PARSE_ERROR
-profitandloss,27,ADANIENSOL,year,TTM,PARSE_ERROR
-profitandloss,40,ADANIENT,year,TTM,PARSE_ERROR
-profitandloss,49,ADANIGREEN,year,TTM,PARSE_ERROR
-profitandloss,62,ADANIPORTS,year,TTM,PARSE_ERROR
-profitandloss,75,ADANIPORTS,year,TTM,PARSE_ERROR
-profitandloss,88,ADANIPOWER,year,TTM,PARSE_ERROR
-profitandloss,101,AMBUJACEM,year,TTM,PARSE_ERROR
-profitandloss,114,APOLLOHOSP,year,TTM,PARSE_ERROR
-profitandloss,127,ASIANPAINT,year,TTM,PARSE_ERROR
-profitandloss,135,ATGL,year,TTM,PARSE_ERROR
-profitandloss,148,BAJAJ-AUTO,year,TTM,PARSE_ERROR
-profitandloss,161,AXISBANK,year,TTM,PARSE_ERROR
-profitandloss,174,BAJAJFINSV,year,TTM,PARSE_ERROR
-profitandloss,187,BAJAJHLDNG,year,TTM,PARSE_ERROR
-profitandloss,198,BAJFINANCE,year,TTM,PARSE_ERROR
-profitandloss,211,BANKBARODA,year,TTM,PARSE_ERROR
-profitandloss,224,BHARTIARTL,year,TTM,PARSE_ERROR
-profitandloss,237,BEL,year,TTM,PARSE_ERROR
-profitandloss,250,BHEL,year,TTM,PARSE_ERROR
-profitandloss,263,BOSCHLTD,year,TTM,PARSE_ERROR
-profitandloss,276,BPCL,year,TTM,PARSE_ERROR
-profitandloss,289,BRITANNIA,year,TTM,PARSE_ERROR
-profitandloss,302,CANBK,year,TTM,PARSE_ERROR
-profitandloss,315,CHOLAFIN,year,TTM,PARSE_ERROR
-profitandloss,328,CIPLA,year,TTM,PARSE_ERROR
-profitandloss,341,COALINDIA,year,TTM,PARSE_ERROR
-profitandloss,354,DABUR,year,TTM,PARSE_ERROR
-profitandloss,367,DIVISLAB,year,TTM,PARSE_ERROR
-profitandloss,380,DLF,year,TTM,PARSE_ERROR
-profitandloss,393,DMART,year,TTM,PARSE_ERROR
-profitandloss,406,DRREDDY,year,TTM,PARSE_ERROR
-profitandloss,419,EICHERMOT,year,TTM,PARSE_ERROR
-profitandloss,432,GAIL,year,TTM,PARSE_ERROR
-profitandloss,445,GODREJCP,year,TTM,PARSE_ERROR
-profitandloss,458,GRASIM,year,TTM,PARSE_ERROR
-profitandloss,471,HAL,year,TTM,PARSE_ERROR
-profitandloss,484,HAVELLS,year,TTM,PARSE_ERROR
-profitandloss,497,HCLTECH,year,TTM,PARSE_ERROR
-profitandloss,510,HDFCBANK,year,TTM,PARSE_ERROR
-profitandloss,523,HDFCLIFE,year,TTM,PARSE_ERROR
-profitandloss,535,HEROMOTOCO,year,TTM,PARSE_ERROR
-profitandloss,548,HINDALCO,year,TTM,PARSE_ERROR
-profitandloss,561,HINDUNILVR,year,TTM,PARSE_ERROR
-profitandloss,574,ICICIBANK,year,TTM,PARSE_ERROR
-profitandloss,587,ICICIGI,year,TTM,PARSE_ERROR
-profitandloss,600,ICICIPRULI,year,TTM,PARSE_ERROR
-profitandloss,613,INDUSINDBK,year,TTM,PARSE_ERROR
-profitandloss,626,INFY,year,TTM,PARSE_ERROR
-profitandloss,639,IOC,year,TTM,PARSE_ERROR
-profitandloss,650,IRCTC,year,TTM,PARSE_ERROR
-profitandloss,663,IRFC,year,TTM,PARSE_ERROR
-profitandloss,676,ITC,year,TTM,PARSE_ERROR
-profitandloss,689,JINDALSTEL,year,TTM,PARSE_ERROR
-profitandloss,692,JIOFIN,year,TTM,PARSE_ERROR
-profitandloss,705,JSWENERGY,year,TTM,PARSE_ERROR
-profitandloss,718,JSWSTEEL,year,TTM,PARSE_ERROR
-profitandloss,731,KOTAKBANK,year,TTM,PARSE_ERROR
-profitandloss,738,LICI,year,TTM,PARSE_ERROR
-profitandloss,751,LODHA,year,TTM,PARSE_ERROR
-profitandloss,764,LT,year,TTM,PARSE_ERROR
-profitandloss,777,LTIM,year,TTM,PARSE_ERROR
-profitandloss,790,M&M,year,TTM,PARSE_ERROR
-profitandloss,803,MARUTI,year,TTM,PARSE_ERROR
-profitandloss,816,MOTHERSON,year,TTM,PARSE_ERROR
-profitandloss,829,NAUKRI,year,TTM,PARSE_ERROR
-profitandloss,842,NESTLEIND,year,TTM,PARSE_ERROR
-profitandloss,855,NHPC,year,TTM,PARSE_ERROR
-profitandloss,868,NTPC,year,TTM,PARSE_ERROR
-profitandloss,881,ONGC,year,TTM,PARSE_ERROR
-profitandloss,894,PFC,year,TTM,PARSE_ERROR
-profitandloss,907,PIDILITIND,year,TTM,PARSE_ERROR
-profitandloss,920,PNB,year,TTM,PARSE_ERROR
-profitandloss,933,POWERGRID,year,TTM,PARSE_ERROR
-profitandloss,946,RECLTD,year,TTM,PARSE_ERROR
-profitandloss,959,RELIANCE,year,TTM,PARSE_ERROR
-profitandloss,972,SBILIFE,year,TTM,PARSE_ERROR
-profitandloss,985,SBIN,year,TTM,PARSE_ERROR
-profitandloss,998,SHREECEM,year,TTM,PARSE_ERROR
-profitandloss,1011,SHRIRAMFIN,year,TTM,PARSE_ERROR
-profitandloss,1036,SUNPHARMA,year,TTM,PARSE_ERROR
-profitandloss,1049,TATACONSUM,year,TTM,PARSE_ERROR
-profitandloss,1062,TATAMOTORS,year,TTM,PARSE_ERROR
-profitandloss,1075,TATAPOWER,year,TTM,PARSE_ERROR
-profitandloss,1088,TATASTEEL,year,TTM,PARSE_ERROR
-profitandloss,1101,TCS,year,TTM,PARSE_ERROR
-profitandloss,1114,TECHM,year,TTM,PARSE_ERROR
-profitandloss,1127,TITAN,year,TTM,PARSE_ERROR
-profitandloss,1140,TORNTPHARM,year,TTM,PARSE_ERROR
-profitandloss,1153,TRENT,year,TTM,PARSE_ERROR
-profitandloss,1166,TVSMOTOR,year,TTM,PARSE_ERROR
-profitandloss,1179,ULTRACEMCO,year,TTM,PARSE_ERROR
-profitandloss,1192,UNIONBANK,year,TTM,PARSE_ERROR
-profitandloss,1205,UNITDSPR,year,TTM,PARSE_ERROR
-profitandloss,1218,VBL,year,TTM,PARSE_ERROR
-profitandloss,1231,VEDL,year,TTM,PARSE_ERROR
-profitandloss,1244,WIPRO,year,TTM,PARSE_ERROR
-profitandloss,1252,ZOMATO,year,TTM,PARSE_ERROR
-profitandloss,1265,ZYDUSLIFE,year,TTM,PARSE_ERROR
-profitandloss,1278,INDIGO,year,TTM,PARSE_ERROR
-balancesheet,1048,ZYDUSLIFE,year,2024.5,PARSE_ERROR
-balancesheet,1069,ZOMATO,year,2024.5,PARSE_ERROR
-balancesheet,1082,WIPRO,year,2024.5,PARSE_ERROR
-balancesheet,1095,VEDL,year,2024.5,PARSE_ERROR
-balancesheet,1133,UNITDSPR,year,2024.5,PARSE_ERROR
+company_id,field,text
+HDFCBANK,compounded_sales_growth,TTM:            47%
+HDFCBANK,compounded_profit_growth,TTM:                27%
+HDFCBANK,roe,Last Year:    17%
+INFY,compounded_sales_growth,TTM:            3%
+INFY,compounded_profit_growth,TTM:                 8%
+INFY,roe,Last Year:     32%
+SBILIFE,compounded_sales_growth,TTM:            43%
+SBILIFE,compounded_profit_growth,TTM:                 18%
+SBILIFE,roe,Last Year:      12%
+TCS,compounded_sales_growth,TTM:            5%             
+TCS,compounded_profit_growth,TTM:                 8%
+TCS,roe,Last Year:       52%

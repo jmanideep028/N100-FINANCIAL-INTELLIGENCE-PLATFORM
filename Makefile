@@ -10,7 +10,7 @@ load:
 	python -m src.etl.loader
 
 ratios:
-	python -m src.analytics.ratios
+	python -m src.analytics.build_ratios
 
 test:
 	python -m pytest tests/ --html=reports/pytest_report.html --self-contained-html

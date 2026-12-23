@@ -1,0 +1,37 @@
+== 1. Rejected rows
+profitandloss unread year labels: {'TTM': 100, 'Mar 2016 9m': 2, 'Mar 2023 15': 1}
+profitandloss unknown tickers: ['ULTRACEMCO', 'UNIONBANK', 'UNITDSPR', 'VBL', 'VEDL', 'WIPRO', 'ZOMATO', 'ZYDUSLIFE']
+balancesheet unread year labels: {'2022': 5, '2021': 5, '2020': 5, '2019': 5, '2018': 5, '2024': 5, '2023': 5, '2024.5': 5, '2017': 4, '2013': 4, '2016': 4, '2015': 4, '2014': 4}
+balancesheet unknown tickers: ['ULTRACEMCO', 'UNIONBANK', 'UNITDSPR', 'VEDL', 'WIPRO', 'ZOMATO', 'ZYDUSLIFE']
+cashflow unread year labels: {'Mar-13': 1, 'Mar-14': 1, 'Mar-15': 1, 'Mar-16': 1, 'Mar-17': 1, 'Mar-18': 1, 'Mar-19': 1, 'Mar-20': 1, 'Mar-21': 1, 'Mar-22': 1, 'Mar-23': 1, 'Mar-24': 1}
+cashflow unknown tickers: ['AGTL', 'ULTRACEMCO', 'UNIONBANK', 'UNITDSPR', 'VBL', 'VEDL', 'WIPRO', 'ZOMATO', 'ZYDUSLIFE']
+== 2. Five company review (raw vs database)
+TCS profitandloss years: 12 mismatched rows: 0
+TCS balancesheet years: 13 mismatched rows: 0
+TCS cashflow years: 12 mismatched rows: 0
+INFY profitandloss years: 12 mismatched rows: 0
+INFY balancesheet years: 13 mismatched rows: 0
+INFY cashflow years: 12 mismatched rows: 0
+RELIANCE profitandloss years: 12 mismatched rows: 0
+RELIANCE balancesheet years: 13 mismatched rows: 0
+RELIANCE cashflow years: 12 mismatched rows: 0
+SUNPHARMA profitandloss years: 12 mismatched rows: 0
+SUNPHARMA balancesheet years: 13 mismatched rows: 0
+SUNPHARMA cashflow years: 12 mismatched rows: 0
+TATASTEEL profitandloss years: 12 mismatched rows: 0
+TATASTEEL balancesheet years: 13 mismatched rows: 0
+TATASTEEL cashflow years: 12 mismatched rows: 0
+== 3. ROE and 5yr revenue CAGR recomputed from raw
+TCS ROE raw 50.94 db 50.94 | CAGR raw 10.46 db 10.46
+INFY ROE raw 29.79 db 29.79 | CAGR raw 13.20 db 13.20
+HINDUNILVR ROE raw 20.07 db 20.07 | CAGR raw 9.50 db 9.50
+== 4. Screener Excel
+Quality Compounder green 76 red 0 | adjusted: False
+Value Pick green 28 red 0 | adjusted: True
+Growth Accelerator green 54 red 0 | adjusted: False
+Dividend Champion green 90 red 0 | adjusted: False
+Debt-Free Blue Chip green 45 red 0 | adjusted: True
+Turnaround Watch green 68 red 0 | adjusted: False
+== 5. Sectors and ABB
+sectors in source file: 10
+('Abbott India Ltd', 'Abbott India Ltd is one of the leading multinational pharmaceutical companies in India and sells its products through independent distributors primarily within India.')

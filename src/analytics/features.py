@@ -65,8 +65,9 @@ def load_core():
         orph = (~d.company_id.isin(ids)).sum(); d = d[d.company_id.isin(ids)]
         d = d.sort_values(["company_id", "ym"])
         d["Y"] = d.ym.str[:4].astype(int)
-        dup = d.duplicated(["company_id", "Y"]).sum()
-        d = d.drop_duplicates(["company_id", "Y"], keep="last")
+        key = ["company_id", "Y" if k == "profitandloss" else "ym"]
+        dup = d.duplicated(key).sum()
+        d = d.drop_duplicates(key, keep="last")
         LOG.append(dict(table=k, rows_in=n0, bad_year=bad, orphans=orph, dupes=dup, rows_out=len(d)))
         out[k] = d
     return co, out["profitandloss"], out["balancesheet"], out["cashflow"]
@@ -77,8 +78,8 @@ def build():
     co, pl, bs, cf = load_core()
     sec = pd.read_excel(_f("sectors"), header=0); sec["company_id"] = norm_ticker(sec.company_id)
     mc = pd.read_excel(_f("market_cap"), header=0); mc["company_id"] = norm_ticker(mc.company_id)
-    m = pl.drop(columns=["id"]).merge(bs.drop(columns=["id", "year", "ym"]), on=["company_id", "Y"], how="left") \
-          .merge(cf.drop(columns=["id", "year", "ym"]), on=["company_id", "Y"], how="left")
+    m = pl.drop(columns=["id"]).merge(bs.drop(columns=["id", "year", "Y"]), on=["company_id", "ym"], how="left") \
+          .merge(cf.drop(columns=["id", "year", "Y"]), on=["company_id", "ym"], how="left")
     m = m.merge(sec[["company_id", "broad_sector", "sub_sector"]], on="company_id", how="left")
     eq = m.equity_capital + m.reserves
     ebit = m.operating_profit - m.depreciation
