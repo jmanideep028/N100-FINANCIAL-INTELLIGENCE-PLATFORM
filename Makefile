@@ -16,7 +16,7 @@ test:
 	python -m pytest tests/ --html=reports/pytest_report.html --self-contained-html
 
 report:
-	python -m src.reports.portfolio_report
+	python -m src.reports.tearsheet && python -m src.reports.sector_report && python -m src.reports.portfolio_report
 
 dashboard:
 	python -m streamlit run src/dashboard/app.py --server.port 8501
